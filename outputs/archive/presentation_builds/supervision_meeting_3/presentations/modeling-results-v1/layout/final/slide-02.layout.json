@@ -1,0 +1,929 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/pfcvsy",
+    "id": "pfcvsy",
+    "slide": 2,
+    "layoutId": "0797b449-75f7-42cb-951f-b2e013ba2ac7",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "9190a550-e8dc-4c93-9021-03c65002d86e",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "Aptos",
+      "Aptos Display"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "0797b449-75f7-42cb-951f-b2e013ba2ac7",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "9190a550-e8dc-4c93-9021-03c65002d86e",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "9190a550-e8dc-4c93-9021-03c65002d86e",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fyxobm58",
+      "id": "1",
+      "bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "#FBFCFE",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8jqh0fep",
+      "id": "2",
+      "bbox": [
+        64,
+        42,
+        420,
+        20
+      ],
+      "geometry": "rect",
+      "text": "PROGRESS",
+      "textPreview": "PROGRESS",
+      "resolvedFontSize": 10,
+      "resolvedTextStyle": {
+        "fontSize": 10,
+        "typeface": "Aptos",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "PROGRESS"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "PROGRESS",
+          "runs": [
+            {
+              "index": 1,
+              "text": "PROGRESS",
+              "fontSize": 10,
+              "typeface": "Aptos",
+              "color": "#275EFE",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/x4nap4r6",
+      "id": "3",
+      "bbox": [
+        1140,
+        42,
+        72,
+        20
+      ],
+      "geometry": "rect",
+      "text": "02",
+      "textPreview": "02",
+      "resolvedFontSize": 10,
+      "resolvedTextStyle": {
+        "fontSize": 10,
+        "typeface": "Aptos",
+        "bold": true,
+        "alignment": "right"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "02"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "02",
+          "runs": [
+            {
+              "index": 1,
+              "text": "02",
+              "fontSize": 10,
+              "typeface": "Aptos",
+              "color": "#657080",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qpg3ex0n",
+      "id": "4",
+      "bbox": [
+        64,
+        74,
+        1152,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "#E7EBF0",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fa9w3m94",
+      "id": "5",
+      "bbox": [
+        64,
+        92,
+        950,
+        88
+      ],
+      "geometry": "rect",
+      "text": "The thesis is now framed as a predictive benchmark, not a claim that ML must dominate.",
+      "textPreview": "The thesis is now framed as a predictive benchmark, not a claim that ML must dominate.",
+      "resolvedFontSize": 34,
+      "resolvedTextStyle": {
+        "fontSize": 34,
+        "typeface": "Aptos Display",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "The thesis is now framed as a predictive benchmark, not a claim"
+          },
+          {
+            "index": 2,
+            "text": "that ML must dominate."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "The thesis is now framed as a predictive benchmark, not a claim that ML must dominate.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "The thesis is now framed as a predictive benchmark, not a claim that ML must dominate.",
+              "fontSize": 34,
+              "typeface": "Aptos Display",
+              "color": "#17202A",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8v6psfil",
+      "id": "6",
+      "bbox": [
+        76,
+        214,
+        320,
+        150
+      ],
+      "geometry": "rect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#E7EBF0",
+      "lineWidth": 1
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xczed8v6",
+      "id": "7",
+      "bbox": [
+        76,
+        214,
+        5,
+        150
+      ],
+      "geometry": "rect",
+      "fillColor": "#275EFE",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qtcj6tov",
+      "id": "8",
+      "bbox": [
+        98,
+        232,
+        276,
+        24
+      ],
+      "geometry": "rect",
+      "text": "Framing tightened",
+      "textPreview": "Framing tightened",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "fontSize": 15,
+        "typeface": "Aptos",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Framing tightened"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Framing tightened",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Framing tightened",
+              "fontSize": 15,
+              "typeface": "Aptos",
+              "color": "#17202A",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/je9cvixc",
+      "id": "9",
+      "bbox": [
+        98,
+        264,
+        276,
+        84
+      ],
+      "geometry": "rect",
+      "text": "Research question now asks whether nonlinear ML improves pseudo-out-of-sample prediction of monthly lending-rate adjustments around ECB action windows.",
+      "textPreview": "Research question now asks whether nonlinear ML improves pseudo-out-of-sample prediction of monthly lending-rate adjustments around ECB a...",
+      "resolvedFontSize": 12.51,
+      "resolvedTextStyle": {
+        "fontSize": 12.51,
+        "typeface": "Aptos",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Research question now asks whether nonlinear ML"
+          },
+          {
+            "index": 2,
+            "text": "improves pseudo-out-of-sample prediction of monthly"
+          },
+          {
+            "index": 3,
+            "text": "lending-rate adjustments around ECB action windows."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Research question now asks whether nonlinear ML improves pseudo-out-of-sample prediction of monthly lending-rate adjustments around ECB action windows.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Research question now asks whether nonlinear ML improves pseudo-out-of-sample prediction of monthly lending-rate adjustments around ECB action windows.",
+              "fontSize": 12.51,
+              "typeface": "Aptos",
+              "color": "#657080"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nih4byhg",
+      "id": "10",
+      "bbox": [
+        438,
+        214,
+        320,
+        150
+      ],
+      "geometry": "rect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#E7EBF0",
+      "lineWidth": 1
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/yxobm58z",
+      "id": "11",
+      "bbox": [
+        438,
+        214,
+        5,
+        150
+      ],
+      "geometry": "rect",
+      "fillColor": "#138A72",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5o7qpg3e",
+      "id": "12",
+      "bbox": [
+        460,
+        232,
+        276,
+        24
+      ],
+      "geometry": "rect",
+      "text": "Pipeline implemented",
+      "textPreview": "Pipeline implemented",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "fontSize": 15,
+        "typeface": "Aptos",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Pipeline implemented"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Pipeline implemented",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Pipeline implemented",
+              "fontSize": 15,
+              "typeface": "Aptos",
+              "color": "#17202A",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/g3ex0nux",
+      "id": "13",
+      "bbox": [
+        460,
+        264,
+        276,
+        84
+      ],
+      "geometry": "rect",
+      "text": "Final pipeline uses expanding-window folds, fold-specific ECM terms, date-based tuning, and explicit feature allowlists.",
+      "textPreview": "Final pipeline uses expanding-window folds, fold-specific ECM terms, date-based tuning, and explicit feature allowlists.",
+      "resolvedFontSize": 12.51,
+      "resolvedTextStyle": {
+        "fontSize": 12.51,
+        "typeface": "Aptos",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Final pipeline uses expanding-window folds,"
+          },
+          {
+            "index": 2,
+            "text": "fold-specific ECM terms, date-based tuning, and"
+          },
+          {
+            "index": 3,
+            "text": "explicit feature allowlists."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Final pipeline uses expanding-window folds, fold-specific ECM terms, date-based tuning, and explicit feature allowlists.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Final pipeline uses expanding-window folds, fold-specific ECM terms, date-based tuning, and explicit feature allowlists.",
+              "fontSize": 12.51,
+              "typeface": "Aptos",
+              "color": "#657080"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/r65wjudg",
+      "id": "14",
+      "bbox": [
+        800,
+        214,
+        320,
+        150
+      ],
+      "geometry": "rect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#E7EBF0",
+      "lineWidth": 1
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ylc7u54z",
+      "id": "15",
+      "bbox": [
+        800,
+        214,
+        5,
+        150
+      ],
+      "geometry": "rect",
+      "fillColor": "#D95D39",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9cvixcze",
+      "id": "16",
+      "bbox": [
+        822,
+        232,
+        276,
+        24
+      ],
+      "geometry": "rect",
+      "text": "Result is nuanced",
+      "textPreview": "Result is nuanced",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "fontSize": 15,
+        "typeface": "Aptos",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Result is nuanced"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Result is nuanced",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Result is nuanced",
+              "fontSize": 15,
+              "typeface": "Aptos",
+              "color": "#17202A",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gr2p8nqx",
+      "id": "17",
+      "bbox": [
+        822,
+        264,
+        276,
+        84
+      ],
+      "geometry": "rect",
+      "text": "Nonlinear ML does not uniformly outperform simpler baselines. That is treated as the empirical result, not as failure.",
+      "textPreview": "Nonlinear ML does not uniformly outperform simpler baselines. That is treated as the empirical result, not as failure.",
+      "resolvedFontSize": 12.51,
+      "resolvedTextStyle": {
+        "fontSize": 12.51,
+        "typeface": "Aptos",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Nonlinear ML does not uniformly outperform simpler"
+          },
+          {
+            "index": 2,
+            "text": "baselines. That is treated as the empirical result, not"
+          },
+          {
+            "index": 3,
+            "text": "as failure."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Nonlinear ML does not uniformly outperform simpler baselines. That is treated as the empirical result, not as failure.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Nonlinear ML does not uniformly outperform simpler baselines. That is treated as the empirical result, not as failure.",
+              "fontSize": 12.51,
+              "typeface": "Aptos",
+              "color": "#657080"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/rytsvu9k",
+      "id": "18",
+      "bbox": [
+        100,
+        437,
+        6,
+        6
+      ],
+      "geometry": "rect",
+      "fillColor": "#275EFE",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/yd0z6103",
+      "id": "19",
+      "bbox": [
+        118,
+        430,
+        900,
+        38
+      ],
+      "geometry": "rect",
+      "text": "Core phrasing: predictive pass-through behavior, not structural causal pass-through.",
+      "textPreview": "Core phrasing: predictive pass-through behavior, not structural causal pass-through.",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "fontSize": 16,
+        "typeface": "Aptos",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Core phrasing: predictive pass-through behavior, not structural causal pass-through."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Core phrasing: predictive pass-through behavior, not structural causal pass-through.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Core phrasing: predictive pass-through behavior, not structural causal pass-through.",
+              "fontSize": 16,
+              "typeface": "Aptos",
+              "color": "#17202A"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/a9w3m94f",
+      "id": "20",
+      "bbox": [
+        100,
+        483,
+        6,
+        6
+      ],
+      "geometry": "rect",
+      "fillColor": "#138A72",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zupwb2hw",
+      "id": "21",
+      "bbox": [
+        118,
+        476,
+        900,
+        38
+      ],
+      "geometry": "rect",
+      "text": "Current decision need: which robustness and interpretation checks best support the results chapter?",
+      "textPreview": "Current decision need: which robustness and interpretation checks best support the results chapter?",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "fontSize": 16,
+        "typeface": "Aptos",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Current decision need: which robustness and interpretation checks best support the results chapter?"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Current decision need: which robustness and interpretation checks best support the results chapter?",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Current decision need: which robustness and interpretation checks best support the results chapter?",
+              "fontSize": 16,
+              "typeface": "Aptos",
+              "color": "#17202A"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 22,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/sfil0rqd",
+      "id": "22",
+      "bbox": [
+        64,
+        666,
+        1152,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "#E7EBF0",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 23,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/h0fepkzu",
+      "id": "23",
+      "bbox": [
+        64,
+        682,
+        760,
+        18
+      ],
+      "geometry": "rect",
+      "text": "Vedarth Mittal | MSc Thesis | Supervision Meeting",
+      "textPreview": "Vedarth Mittal | MSc Thesis | Supervision Meeting",
+      "resolvedFontSize": 9.51,
+      "resolvedTextStyle": {
+        "fontSize": 9.51,
+        "typeface": "Aptos",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Vedarth Mittal | MSc Thesis | Supervision Meeting"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Vedarth Mittal | MSc Thesis | Supervision Meeting",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Vedarth Mittal | MSc Thesis | Supervision Meeting",
+              "fontSize": 9.51,
+              "typeface": "Aptos",
+              "color": "#657080"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 24,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/al87ed8b",
+      "id": "24",
+      "bbox": [
+        842,
+        682,
+        374,
+        18
+      ],
+      "geometry": "rect",
+      "text": "Predictive benchmarking, not causal identification",
+      "textPreview": "Predictive benchmarking, not causal identification",
+      "resolvedFontSize": 9.51,
+      "resolvedTextStyle": {
+        "fontSize": 9.51,
+        "typeface": "Aptos",
+        "alignment": "right"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Predictive benchmarking, not causal identification"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Predictive benchmarking, not causal identification",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Predictive benchmarking, not causal identification",
+              "fontSize": 9.51,
+              "typeface": "Aptos",
+              "color": "#657080"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}

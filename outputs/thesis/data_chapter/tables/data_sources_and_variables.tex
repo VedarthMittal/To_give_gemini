@@ -1,0 +1,19 @@
+\begin{table}
+\caption{Main data sources, variables, and panel treatment.}
+\label{tab:data_sources_and_variables}
+\begin{tabular}{lllll}
+\toprule
+source & variables & source\_frequency & panel\_treatment & role \\
+\midrule
+Constructed panel spine & country, date & Monthly & Defines the 19-country monthly country-date grid. & Panel identifiers \\
+ECB policy-rate series & policy\_rate, dpolicy\_rate, is\_action\_window & Daily to monthly & Start-of-month policy rate; policy change computed once at ECB-month level. & Policy timing and evaluation windows \\
+ECB SDW MFI interest-rate statistics & lending\_rate\_nfc, lending\_rate\_hh and their first differences & Monthly & Country-level retail lending rates; differenced within country. & Target construction \\
+ECB / Euribor series & euribor\_3m, euribor\_vol & Monthly & Monthly Euribor and three-month rolling volatility. & Market funding conditions \\
+Eurostat & hicp\_yoy, unemployment, gdp\_growth & Monthly / quarterly & Inflation and unemployment are monthly; GDP growth is publication-lag aligned. & Macroeconomic controls \\
+ECB structural and balance-sheet statistics & hhi, log\_loan\_to\_gdp & Annual / monthly-quarterly aligned & Banking concentration and transformed loan-to-GDP proxy. & Banking structure and credit depth \\
+ECB sovereign bond yields & sovereign\_spread & Monthly & Country sovereign yield less German sovereign yield. & Sovereign-risk control \\
+World Bank & npl\_ratio, capital\_ratio & Annual & Lagged annual banking variables; recent gaps are carried forward with flags. & Bank balance-sheet controls \\
+Constructed data-quality flags & hhi\_imputed, npl\_stale, capital\_stale & Monthly & Indicators for forward-filled or stale annual values. & Data transparency controls \\
+\bottomrule
+\end{tabular}
+\end{table}

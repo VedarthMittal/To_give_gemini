@@ -1,0 +1,17 @@
+metric,before,after
+rows,5244,5244
+columns,21,23
+countries,19,19
+months,276,276
+duplicate_country_date_rows,0,0
+unique_action_months,115,112
+action_window_rows,2185,2128
+policy_change_months,46,46
+rows_with_changed_dpolicy_rate,19,0
+rows_with_changed_action_window,57,0
+npl_stale_rows,not present,324
+capital_stale_rows,not present,324
+dlending_rate_nfc_nonmissing,4745,4745
+dpolicy_rate_nonmissing,5243,5244
+npl_ratio_nonmissing,3864,3864
+capital_ratio_nonmissing,3936,3936

@@ -1,0 +1,24 @@
+\begin{table}
+\caption{Automated verification checks for the data chapter artifacts.}
+\label{tab:verification_checks}
+\begin{tabular}{llll}
+\toprule
+check & actual & expected & status \\
+\midrule
+rows & 5244 & 5244 & pass \\
+columns & 23 & 23 & pass \\
+countries & 19 & 19 & pass \\
+months & 276 & 276 & pass \\
+duplicate\_country\_date\_rows & 0 & 0 & pass \\
+policy\_rate\_month\_common\_max\_unique\_values & 1 & 1 & pass \\
+dpolicy\_rate\_month\_common\_max\_unique\_values & 1 & 1 & pass \\
+is\_action\_window\_month\_common\_max\_unique\_values & 1 & 1 & pass \\
+is\_action\_window\_policy\_change\_plus\_three\_months & matches & matches & pass \\
+missingness\_total\_reconciles & 6009 & 6009 & pass \\
+policy\_change\_months & 46 & 46 & pass \\
+action\_window\_rows & 2128 & 2128 & pass \\
+npl\_stale\_rows & 324 & 324 & pass \\
+capital\_stale\_rows & 324 & 324 & pass \\
+\bottomrule
+\end{tabular}
+\end{table}

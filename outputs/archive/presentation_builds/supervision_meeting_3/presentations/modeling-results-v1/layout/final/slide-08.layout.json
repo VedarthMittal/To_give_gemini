@@ -1,0 +1,922 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/y95a3u",
+    "id": "y95a3u",
+    "slide": 8,
+    "layoutId": "0797b449-75f7-42cb-951f-b2e013ba2ac7",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "9190a550-e8dc-4c93-9021-03c65002d86e",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "Aptos",
+      "Aptos Display"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "0797b449-75f7-42cb-951f-b2e013ba2ac7",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "9190a550-e8dc-4c93-9021-03c65002d86e",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "9190a550-e8dc-4c93-9021-03c65002d86e",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qpg3ex0n",
+      "id": "1",
+      "bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "#FBFCFE",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xczed8v6",
+      "id": "2",
+      "bbox": [
+        64,
+        42,
+        420,
+        20
+      ],
+      "geometry": "rect",
+      "text": "ML MODELS",
+      "textPreview": "ML MODELS",
+      "resolvedFontSize": 10,
+      "resolvedTextStyle": {
+        "fontSize": 10,
+        "typeface": "Aptos",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ML MODELS"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ML MODELS",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ML MODELS",
+              "fontSize": 10,
+              "typeface": "Aptos",
+              "color": "#275EFE",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8v6psfil",
+      "id": "3",
+      "bbox": [
+        1140,
+        42,
+        72,
+        20
+      ],
+      "geometry": "rect",
+      "text": "08",
+      "textPreview": "08",
+      "resolvedFontSize": 10,
+      "resolvedTextStyle": {
+        "fontSize": 10,
+        "typeface": "Aptos",
+        "bold": true,
+        "alignment": "right"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "08"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "08",
+          "runs": [
+            {
+              "index": 1,
+              "text": "08",
+              "fontSize": 10,
+              "typeface": "Aptos",
+              "color": "#657080",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fyxobm58",
+      "id": "4",
+      "bbox": [
+        64,
+        74,
+        1152,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "#E7EBF0",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qd4vmtwr",
+      "id": "5",
+      "bbox": [
+        64,
+        92,
+        950,
+        88
+      ],
+      "geometry": "rect",
+      "text": "The ML models test whether richer flexibility generalizes out of sample.",
+      "textPreview": "The ML models test whether richer flexibility generalizes out of sample.",
+      "resolvedFontSize": 34,
+      "resolvedTextStyle": {
+        "fontSize": 34,
+        "typeface": "Aptos Display",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "The ML models test whether richer flexibility generalizes out of"
+          },
+          {
+            "index": 2,
+            "text": "sample."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "The ML models test whether richer flexibility generalizes out of sample.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "The ML models test whether richer flexibility generalizes out of sample.",
+              "fontSize": 34,
+              "typeface": "Aptos Display",
+              "color": "#17202A",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/x4nap4r6",
+      "id": "6",
+      "bbox": [
+        80,
+        205,
+        310,
+        246
+      ],
+      "geometry": "rect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#E7EBF0",
+      "lineWidth": 1
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8jqh0fep",
+      "id": "7",
+      "bbox": [
+        80,
+        205,
+        5,
+        246
+      ],
+      "geometry": "rect",
+      "fillColor": "#138A72",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fmlkjm1c",
+      "id": "8",
+      "bbox": [
+        102,
+        223,
+        266,
+        24
+      ],
+      "geometry": "rect",
+      "text": "ElasticNet",
+      "textPreview": "ElasticNet",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "fontSize": 15,
+        "typeface": "Aptos",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ElasticNet"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ElasticNet",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ElasticNet",
+              "fontSize": 15,
+              "typeface": "Aptos",
+              "color": "#17202A",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/q1orytsv",
+      "id": "9",
+      "bbox": [
+        102,
+        255,
+        266,
+        180
+      ],
+      "geometry": "rect",
+      "text": "Linear model with L1/L2 regularization.\n\nUses broad controls, country indicators, missingness indicators, and pre-specified policy-friction interactions.",
+      "textPreview": "Linear model with L1/L2 regularization. |  | Uses broad controls, country indicators, missingness indicators, and pre-specified policy-fr...",
+      "resolvedFontSize": 12.51,
+      "resolvedTextStyle": {
+        "fontSize": 12.51,
+        "typeface": "Aptos",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 5,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Linear model with L1/L2 regularization."
+          },
+          {
+            "index": 2,
+            "text": ""
+          },
+          {
+            "index": 3,
+            "text": "Uses broad controls, country indicators, missingness"
+          },
+          {
+            "index": 4,
+            "text": "indicators, and pre-specified policy-friction"
+          },
+          {
+            "index": 5,
+            "text": "interactions."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Linear model with L1/L2 regularization.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Linear model with L1/L2 regularization.",
+              "fontSize": 12.51,
+              "typeface": "Aptos",
+              "color": "#657080"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "text": "Uses broad controls, country indicators, missingness indicators, and pre-specified policy-friction interactions.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Uses broad controls, country indicators, missingness indicators, and pre-specified policy-friction interactions.",
+              "fontSize": 12.51,
+              "typeface": "Aptos",
+              "color": "#657080"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4nap4r65",
+      "id": "10",
+      "bbox": [
+        438,
+        205,
+        310,
+        246
+      ],
+      "geometry": "rect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#E7EBF0",
+      "lineWidth": 1
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/t83itgfm",
+      "id": "11",
+      "bbox": [
+        438,
+        205,
+        5,
+        246
+      ],
+      "geometry": "rect",
+      "fillColor": "#275EFE",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/mhk3q5o7",
+      "id": "12",
+      "bbox": [
+        460,
+        223,
+        266,
+        24
+      ],
+      "geometry": "rect",
+      "text": "EBM",
+      "textPreview": "EBM",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "fontSize": 15,
+        "typeface": "Aptos",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "EBM"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "EBM",
+          "runs": [
+            {
+              "index": 1,
+              "text": "EBM",
+              "fontSize": 15,
+              "typeface": "Aptos",
+              "color": "#17202A",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/b2hwfyxo",
+      "id": "13",
+      "bbox": [
+        460,
+        255,
+        266,
+        180
+      ],
+      "geometry": "rect",
+      "text": "Additive nonlinear model.\n\nLearns feature-effect curves and selected pairwise interactions; main interpretation model.",
+      "textPreview": "Additive nonlinear model. |  | Learns feature-effect curves and selected pairwise interactions; main interpretation model.",
+      "resolvedFontSize": 12.51,
+      "resolvedTextStyle": {
+        "fontSize": 12.51,
+        "typeface": "Aptos",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 4,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Additive nonlinear model."
+          },
+          {
+            "index": 2,
+            "text": ""
+          },
+          {
+            "index": 3,
+            "text": "Learns feature-effect curves and selected pairwise"
+          },
+          {
+            "index": 4,
+            "text": "interactions; main interpretation model."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Additive nonlinear model.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Additive nonlinear model.",
+              "fontSize": 12.51,
+              "typeface": "Aptos",
+              "color": "#657080"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "text": "Learns feature-effect curves and selected pairwise interactions; main interpretation model.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Learns feature-effect curves and selected pairwise interactions; main interpretation model.",
+              "fontSize": 12.51,
+              "typeface": "Aptos",
+              "color": "#657080"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4byhgn29",
+      "id": "14",
+      "bbox": [
+        796,
+        205,
+        310,
+        246
+      ],
+      "geometry": "rect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#E7EBF0",
+      "lineWidth": 1
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/twra5gbq",
+      "id": "15",
+      "bbox": [
+        796,
+        205,
+        5,
+        246
+      ],
+      "geometry": "rect",
+      "fillColor": "#D95D39",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/m58z25kb",
+      "id": "16",
+      "bbox": [
+        818,
+        223,
+        266,
+        24
+      ],
+      "geometry": "rect",
+      "text": "XGBoost / LightGBM",
+      "textPreview": "XGBoost / LightGBM",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "fontSize": 15,
+        "typeface": "Aptos",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "XGBoost / LightGBM"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "XGBoost / LightGBM",
+          "runs": [
+            {
+              "index": 1,
+              "text": "XGBoost / LightGBM",
+              "fontSize": 15,
+              "typeface": "Aptos",
+              "color": "#17202A",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bq1oryts",
+      "id": "17",
+      "bbox": [
+        818,
+        255,
+        266,
+        180
+      ],
+      "geometry": "rect",
+      "text": "Boosted-tree benchmarks.\n\nLearn nonlinear splits and interactions automatically, but do not inherently model panel dependence.",
+      "textPreview": "Boosted-tree benchmarks. |  | Learn nonlinear splits and interactions automatically, but do not inherently model panel dependence.",
+      "resolvedFontSize": 12.51,
+      "resolvedTextStyle": {
+        "fontSize": 12.51,
+        "typeface": "Aptos",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 5,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Boosted-tree benchmarks."
+          },
+          {
+            "index": 2,
+            "text": ""
+          },
+          {
+            "index": 3,
+            "text": "Learn nonlinear splits and interactions"
+          },
+          {
+            "index": 4,
+            "text": "automatically, but do not inherently model panel"
+          },
+          {
+            "index": 5,
+            "text": "dependence."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Boosted-tree benchmarks.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Boosted-tree benchmarks.",
+              "fontSize": 12.51,
+              "typeface": "Aptos",
+              "color": "#657080"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "text": "Learn nonlinear splits and interactions automatically, but do not inherently model panel dependence.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Learn nonlinear splits and interactions automatically, but do not inherently model panel dependence.",
+              "fontSize": 12.51,
+              "typeface": "Aptos",
+              "color": "#657080"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/47y1kre1",
+      "id": "18",
+      "bbox": [
+        96,
+        525,
+        6,
+        6
+      ],
+      "geometry": "rect",
+      "fillColor": "#275EFE",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/tsvu9kni",
+      "id": "19",
+      "bbox": [
+        114,
+        518,
+        980,
+        38
+      ],
+      "geometry": "rect",
+      "text": "Tree models use country indicators and the same time-aware evaluation design as the linear models.",
+      "textPreview": "Tree models use country indicators and the same time-aware evaluation design as the linear models.",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "fontSize": 16,
+        "typeface": "Aptos",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Tree models use country indicators and the same time-aware evaluation design as the linear models."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Tree models use country indicators and the same time-aware evaluation design as the linear models.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Tree models use country indicators and the same time-aware evaluation design as the linear models.",
+              "fontSize": 16,
+              "typeface": "Aptos",
+              "color": "#17202A"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xkf6dcbu",
+      "id": "20",
+      "bbox": [
+        64,
+        666,
+        1152,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "#E7EBF0",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4zidonyd",
+      "id": "21",
+      "bbox": [
+        64,
+        682,
+        760,
+        18
+      ],
+      "geometry": "rect",
+      "text": "Vedarth Mittal | MSc Thesis | Supervision Meeting",
+      "textPreview": "Vedarth Mittal | MSc Thesis | Supervision Meeting",
+      "resolvedFontSize": 9.51,
+      "resolvedTextStyle": {
+        "fontSize": 9.51,
+        "typeface": "Aptos",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Vedarth Mittal | MSc Thesis | Supervision Meeting"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Vedarth Mittal | MSc Thesis | Supervision Meeting",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Vedarth Mittal | MSc Thesis | Supervision Meeting",
+              "fontSize": 9.51,
+              "typeface": "Aptos",
+              "color": "#657080"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 22,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fepkzupw",
+      "id": "22",
+      "bbox": [
+        842,
+        682,
+        374,
+        18
+      ],
+      "geometry": "rect",
+      "text": "Predictive benchmarking, not causal identification",
+      "textPreview": "Predictive benchmarking, not causal identification",
+      "resolvedFontSize": 9.51,
+      "resolvedTextStyle": {
+        "fontSize": 9.51,
+        "typeface": "Aptos",
+        "alignment": "right"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Predictive benchmarking, not causal identification"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Predictive benchmarking, not causal identification",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Predictive benchmarking, not causal identification",
+              "fontSize": 9.51,
+              "typeface": "Aptos",
+              "color": "#657080"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}

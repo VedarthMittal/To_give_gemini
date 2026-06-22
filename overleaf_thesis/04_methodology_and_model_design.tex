@@ -1,0 +1,244 @@
+% Chapter 4: Methodology and Model Design.
+%
+% AGREED SPINE (revised June 2026). Authoritative handoff:
+%   docs/management/methodology_session_handoff_current.md
+%
+%   Opening (unnumbered)                                   [WRITTEN, locked]
+%   1. Prediction Task and Information Set                 [WRITTEN, locked]
+%   2. Predictor Design                                    [WRITTEN, locked]
+%   3. Preprocessing and Leakage Controls                  [DRAFTED, awaiting review]
+%   4. The Model Suite (one subsection per model)          [DRAFTED, awaiting review]
+%   5. Joint-Output Learning                               [DRAFTED, awaiting review]
+%   6. Evaluation (metrics, expanding window, tuning)      [6.1, 6.3 DRAFTED; 6.2 locked]
+%   7. Model Interpretation (methods only)                 [DRAFTED, awaiting review]
+%   8. Implementation and Reproducibility                  [DRAFTED, awaiting review]
+%
+% Rules: design only, no results/RMSE values/winners (those are Chapter 5).
+% Voice: docs/management/writing_style.md and the locked Chapters 1 and 3
+% (01_introduction.tex, 03_data_and_preprocessing.tex), plus the memory file
+% thesis-writing-prefs. Sections forward only; each title must match its text.
+% The \chapter heading and \label{chap:mod} live in main.tex.
+
+This chapter sets out how the monthly change in bank lending rates is predicted and how the competing models are compared. Building on the panel described in Chapter~\ref{chap:data}, it defines the prediction task, constructs the predictors, specifies the models, and establishes how their accuracy is measured. The design rests on one requirement, that the models be comparable. Each predicts the same one-month-ahead change using only earlier information, and each is trained on past years and evaluated on later ones. Because the target, the predictors, and the evaluation are shared, any difference in accuracy reflects the models rather than the way they were tested \citep{mullainathan2017}.
+
+The models differ in the form of relationship they allow between the predictors and the target. The simplest predicts no change from one month to the next and serves as a naive benchmark. Linear and econometric specifications follow, and then machine-learning models that allow the relationship to be nonlinear. These include regularised linear models, additive glass-box models, boosted trees, and a shallow neural network. The comparison therefore turns on flexibility. It contrasts models that can represent nonlinear relationships with those restricted to a linear form, not machine learning against other methods.
+
+Beyond this comparison of model forms, a further model predicts the corporate and household lending-rate changes together rather than separately. This addresses the third subquestion, whether modelling the two targets jointly improves accuracy over modelling each alone.
+
+The interpretation methods introduced later describe how the trained models behave and which variables are most important to their predictions, not what causes lending rates to move.
+
+\section{Prediction Task and Information Set}\label{sec:task}
+
+The unit of observation is a country in a given month. For country $i$ in month $t$, the lending rate for borrower group $k$ is written $r^{k}_{i,t}$, where $k$ is either lending to non-financial corporations or lending to households for house purchase. The quantity to be predicted is the change in this rate from the previous month, $\Delta r^{k}_{i,t} = r^{k}_{i,t} - r^{k}_{i,t-1}$, measured in percentage points. Chapter~\ref{chap:data} defined these rates and their sources. The corporate change is the primary target and the household change is the secondary comparison.
+
+A prediction is formed one month at a time. Each model predicts the month-$t$ change from a set of predictors $X_{i,t}$ that is known before that change is observed,
+\begin{equation}\label{eq:prediction_function}
+\widehat{\Delta r}^{\,k}_{i,t} = f_{k}\!\left(X_{i,t}\right),
+\end{equation}
+where $\widehat{\Delta r}^{\,k}_{i,t}$ is the predicted change and $f_{k}$ is the relationship each model estimates from past data. The actual change differs from this prediction by an error, and the size of that error across all predictions is what the evaluation in Section~\ref{sec:metrics} measures. The policy-rate change for month $t$ belongs to $X_{i,t}$, because the ECB decision is known at the start of the month while the lending-rate response unfolds over the month that follows. Every other predictor enters at its most recent value before month $t$, including market rates, macroeconomic conditions, and the previous month's lending-rate change. No predictor uses information that would have been unavailable when the prediction was made.
+
+The content of $X_{i,t}$ depends on whether a model predicts one target or both. A single-target model uses that target's own recent history together with the policy-rate path, market rates, and the macroeconomic and banking-sector predictors. A joint model predicts both targets at once and uses a shared set of predictors that adds the recent history of the other target. Section~\ref{sec:predictors} sets out these predictors in full. The distinction here is only that the joint model is given both targets' histories, while a single-target model is given one.
+
+A final point concerns the action window, which is used to evaluate predictions but never to form them. Chapter~\ref{chap:data} defined the action window as the month in which the ECB changes its policy rate and the three months that follow, the period over which lending rates adjust. Because these are the months where prediction matters most, accuracy is reported on them first. A model is never told whether a month falls in an action window. The indicator that marks these months is used only afterwards, to select which predictions count toward the primary accuracy measure, so it does not appear in $X_{i,t}$.
+
+\section{Predictor Design}\label{sec:predictors}
+
+This section describes how the panel from Chapter~\ref{chap:data} becomes the predictors the models use. The predictors are formed by lagging, which adds for each month the values observed in earlier months. Lagging keeps the predictors to information available when the prediction is made, and so avoids look-ahead bias.
+
+The policy-rate path shows how lagging works. For each month, the predictors include the policy-rate change in that month and the changes in the three months before it. These are four separate values, one for each month,
+\begin{equation}\label{eq:policy_lags}
+\Delta p_{t},\quad \Delta p_{t-1},\quad \Delta p_{t-2},\quad \Delta p_{t-3}.
+\end{equation}
+In most months the policy rate is unchanged, so several of these terms are zero. A single change shows the structure most clearly. Suppose the policy rate rises by 0.50 percentage points in April and stays fixed in the surrounding months. In the April row, $\Delta p_{t}$ is 0.50 and the three lagged terms are zero. In the May row, $\Delta p_{t}$ is zero and the first lag $\Delta p_{t-1}$ is 0.50. The same rise moves one position further back in each later month, reaching $\Delta p_{t-3}$ in July. Carrying these terms lets a model connect the lending-rate change to a policy move made up to three months earlier.
+
+The three-month span follows the euro-area evidence that pass-through is incomplete in the month of a change and builds over the months that follow \citep{deBondt2002,kok2006}. It also matches the four-month action window defined in Chapter~\ref{chap:data}.
+
+The remaining predictors are lagged in the same way. The market and macroeconomic variables, together with each target's own recent history, are taken from the previous month. The annual banking variables enter with a one-year lag, set when the panel was built in Chapter~\ref{chap:data}.
+
+% NOTE: the 20 ElasticNet interaction terms were intentionally moved OUT of this
+% section. They are model-specific and belong in the elastic net subsection of
+% the model suite (Section 4 below).
+
+\section{Preprocessing and Leakage Controls}\label{sec:preprocessing}
+
+Chapter~\ref{chap:data} left the missing predictor values in place, to be handled within each training fold. This section sets out that handling. Section~\ref{sec:predictors} described which predictors enter and how they are lagged. The present section describes how they are prepared once a model is fit, and the control that keeps that preparation from using the test year.
+
+Missing predictor values are kept rather than discarded. Dropping the affected country-months would remove observations that are otherwise complete. The loss would also fall unevenly across countries, because the gaps are concentrated in particular series and periods. Where a model requires a complete matrix, each missing value is filled with the median of that predictor, and a companion indicator records that the value was filled, so the model can respond to its absence. The median is computed from the training months alone.
+
+Predictors also differ in scale, and some models are sensitive to that difference. Where a model requires the predictors on a common scale, each predictor is standardised, centred on its mean and divided by its standard deviation. Both figures are computed from the training months alone.
+
+These steps share one safeguard. Every figure they use, the median that fills a gap and the mean and standard deviation that set the scale, is computed from the training months of each fold and never from the test year. If the test year contributed to these figures, a model would draw on the period against which it is later judged, which is look-ahead bias \citep{cerqua2025}. Confining the figures to the training months removes that channel. The same rule governs every other quantity that a model learns from data, each estimated inside the training fold and never from the test year.
+
+Country enters each model as a set of indicator variables, one for each country, marking which country a row belongs to. This lets a model carry a separate baseline for each country. The set of countries is fixed in advance and is the same in every fold, so no new country appears in a test year that the model has not already encoded.
+
+\section{The Model Suite}\label{sec:models}
+
+The models are introduced in order of flexibility, from the most restrictive to the most flexible. The first predicts no change and serves as a reference. Two econometric models follow, both linear in the predictors. A regularised linear model comes next, then an additive model with nonlinear terms, then two gradient-boosted-tree models, and finally a neural network. Each model predicts the same monthly change from the information set of Section~\ref{sec:task}, and each is trained and evaluated as Section~\ref{sec:evaluation} sets out. For each model, the subsections below give what it computes, the relationship it assumes, and why it is included. Some models also have hyperparameters, settings that are fixed before fitting rather than learned from the data, such as the strength of a penalty or the depth of a tree. For each such model, the subsection lists a small set of candidate values, and Section~\ref{sec:tuning} explains how one candidate is chosen for each fold.
+
+\subsection{ZeroChange}
+
+The first model predicts no change. For every country-month it sets the predicted change to zero,
+\begin{equation}\label{eq:zerochange}
+\widehat{\Delta r}^{\,k}_{i,t} = 0.
+\end{equation}
+It uses no predictors and estimates no parameters. The assumption is that the lending rate stays at the level of the previous month, so the expected change is zero. This is the naive benchmark, and it is the reference against which the other models are measured. A model that does not predict the monthly change more accurately than this benchmark offers no improvement over it. Section~\ref{sec:metrics} defines the measure that expresses each model's error relative to this benchmark. It has no hyperparameters to tune.
+
+\subsection{Policy-lag fixed-effects regression}
+
+The second model is a linear regression of the monthly change on the recent policy-rate path, with a separate intercept for each country. It uses the four policy-rate-change lags of Section~\ref{sec:predictors} together with a fixed effect for each country,
+\begin{equation}\label{eq:policyols}
+\Delta r^{k}_{i,t} = \alpha_{i} + \sum_{j=0}^{3} \gamma_{j}\,\Delta p_{i,t-j} + \varepsilon_{i,t},
+\end{equation}
+where $\alpha_{i}$ is the country intercept, $\gamma_{j}$ is the response to a policy-rate change $j$ months earlier, and $\varepsilon_{i,t}$ is the error. The model is fit by ordinary least squares, without regularisation or scaling. The country intercept lets the average monthly change differ across countries, but the slopes $\gamma_{j}$ are shared, so the response to a policy-rate change is assumed to be the same in every country and every period. This is a strong restriction, and it makes the model a transparent linear benchmark for pass-through. It has no hyperparameters to tune.
+
+\subsection{Error-correction model}
+
+The third model is the error-correction model, the standard econometric description of interest-rate pass-through \citep{deBondt2002,kok2006}. It separates the long-run relationship between the lending rate and a reference rate from the short-run adjustment toward it. The model is estimated in two stages, both inside the training fold.
+
+The long-run stage regresses the lending-rate level on the reference-rate level, with a separate intercept for each country,
+\begin{equation}\label{eq:ecm_long}
+r^{k}_{i,t} = \mu_{i} + \beta\, s_{i,t} + u_{i,t},
+\end{equation}
+where $s_{i,t}$ is the reference rate, $\mu_{i}$ is the country intercept, and $\beta$ is the common long-run pass-through. The residual of this regression measures how far the lending rate sits from its long-run level, and it forms the error-correction term,
+\begin{equation}\label{eq:ect}
+\mathrm{ECT}_{i,t} = r^{k}_{i,t} - \hat{\mu}_{i} - \hat{\beta}\, s_{i,t}.
+\end{equation}
+The short-run stage then regresses the monthly change on the policy-rate-change lags, the error-correction term from the previous month, and the remaining predictors,
+\begin{equation}\label{eq:ecm_short}
+\Delta r^{k}_{i,t} = \alpha_{i} + \sum_{j=0}^{3} \gamma_{j}\,\Delta p_{i,t-j} + \lambda\,\mathrm{ECT}_{i,t-1} + \theta^{\top} z_{i,t} + \varepsilon_{i,t}.
+\end{equation}
+The coefficient $\lambda$ is the speed of adjustment, the rate at which the lending rate corrects toward its long-run level once the two have drifted apart. The vector $z_{i,t}$ collects the macroeconomic and banking-sector controls together with the lagged three-month Euribor level and its volatility. Both stages are fit by ordinary least squares, without regularisation or scaling.
+
+The model is estimated in two variants that differ only in the reference rate. The first anchors the long-run relationship to the ECB policy rate. The second anchors it to the three-month Euribor, the rate at which banks fund themselves, so that pass-through is measured against funding cost rather than the policy rate \citep{illes2019}. The two variants share the same short-run predictors, namely the policy-rate-change lags, the controls, and the lagged Euribor level and volatility. They differ only in the reference rate that defines the long-run relationship and the error-correction term. The Euribor variant therefore still uses the recent policy-rate changes, and the policy variant still carries the funding-cost signal. Neither variant has hyperparameters to tune.
+
+\subsection{Elastic net}
+
+The fourth model is the elastic net, a linear regression with a penalty on its coefficients \citep{zou2005}. It predicts the monthly change as a weighted sum of the predictors, but it constrains the weights so that the fit stays stable when predictors are many and correlated. The penalty combines two parts, an $L_{1}$ term that drives some coefficients to zero and so selects predictors, and an $L_{2}$ term that shrinks the coefficients of correlated predictors together. The estimate minimises the penalised error,
+\begin{equation}\label{eq:elasticnet}
+\hat{\beta} = \arg\min_{\beta}\ \frac{1}{2N}\sum_{i,t}\bigl(\Delta r^{k}_{i,t} - x_{i,t}^{\top}\beta\bigr)^{2} + \alpha\Bigl( \rho\,\lVert\beta\rVert_{1} + \tfrac{1-\rho}{2}\,\lVert\beta\rVert_{2}^{2} \Bigr),
+\end{equation}
+where $x_{i,t}$ is the predictor vector, $\alpha$ sets the overall strength of the penalty, and $\rho$ divides it between the $L_{1}$ and $L_{2}$ parts. The predictors are standardised inside the fold, so that the penalty applies to each on the same scale.
+
+The elastic net uses a wider predictor set than the linear benchmarks. Beyond the base predictors of Section~\ref{sec:predictors}, it adds twenty interaction terms, each formed as the product of one of the four policy-rate-change lags with one of five moderators. The moderators are the zero-lower-bound indicator, the sovereign spread, the non-performing-loan ratio, the capital ratio, and banking concentration. These interactions let the estimated pass-through differ with the state of the banking system and the monetary regime, while the model stays linear in its coefficients. These interaction terms belong to the elastic net alone.
+
+The elastic net is the first machine-learning model in the suite, and it shows that a machine-learning model can itself be linear. Its two hyperparameters are tuned over a grid of the penalty strength $\alpha$ in $\{0.001, 0.01, 0.1\}$ and the mix $\rho$ in $\{0.2, 0.8\}$, giving six candidate combinations. The selection procedure is described in Section~\ref{sec:tuning}.
+
+\subsection{Explainable boosting machine}
+
+The fifth model is the explainable boosting machine, an additive model with nonlinear terms \citep{nori2019}. It predicts the monthly change as a sum of one function per predictor,
+\begin{equation}\label{eq:ebm}
+\widehat{\Delta r}^{\,k}_{i,t} = \beta_{0} + \sum_{j} f_{j}(x_{j}) + \sum_{(j,l)} f_{jl}(x_{j}, x_{l}),
+\end{equation}
+where each $f_{j}$ is a shape function learned for a single predictor, and the optional terms $f_{jl}$ capture a small number of pairwise interactions. The shape functions are built by gentle cyclic boosting, which fits each predictor in turn over many small rounds \citep{nori2019}. Because the prediction is a sum of per-predictor functions, each function can be read on its own, so the model is nonlinear yet remains inspectable. It takes the predictors on their natural scale and handles missing values within the boosting itself, so it needs neither standardisation nor imputation. Its boosting stops early using a small validation split taken from within the training fold, so the test year plays no part in when it stops.
+
+The explainable boosting machine is tuned over two candidates. The first is additive only, with no pairwise interactions. The second adds a small number of pairwise-interaction terms. The two also differ in the size of the per-predictor functions and in the boosting rate. The selection procedure is described in Section~\ref{sec:tuning}.
+
+\subsection{Gradient-boosted trees}
+
+The sixth and seventh models are gradient-boosted trees, represented by two implementations that grow their trees in different ways. Both build a prediction by adding many shallow regression trees to an initial constant,
+\begin{equation}\label{eq:gbt}
+\widehat{\Delta r}^{\,k}_{i,t} = f_{0} + \sum_{m=1}^{M} \eta\, h_{m}(x_{i,t}),
+\end{equation}
+where $f_{0}$ is an initial constant prediction, each $h_{m}$ is a regression tree, $M$ is the number of trees, and $\eta$ is a learning rate that scales each tree's contribution. Each tree is fit to the part of the target that the previous trees have not yet explained, so the ensemble improves in small steps. A penalty on tree size and leaf values limits how closely the ensemble fits the training data. The trees split the predictors directly, which lets them represent nonlinear effects and interactions without these being specified in advance. They take the predictors on their natural scale and send missing values down a learned default branch at each split, so they need neither standardisation nor imputation \citep{xgboost_missing_docs,lightgbm_missing_docs}.
+
+The two implementations differ in how a tree is grown. XGBoost grows each tree level by level to a fixed depth, using a second-order approximation of the loss \citep{chen2016}. LightGBM grows each tree leaf by leaf, splitting wherever the gain is largest, on histograms of the predictor values \citep{ke2017}. Including both tests whether the tree result depends on the way the trees are built rather than on boosting itself. Each is tuned over three candidates that vary the tree depth or leaf count, the number of trees, the learning rate, the sampling of rows and columns, and the regularisation strength. The selection procedure is described in Section~\ref{sec:tuning}.
+
+\subsection{Multilayer perceptron}
+
+The eighth model is a multilayer perceptron, a small feed-forward neural network \citep{sklearn_mlp}. It passes the predictors through one or two hidden layers of units, each applying a weighted sum followed by a rectified-linear activation, and then to a single output,
+\begin{equation}\label{eq:mlp}
+\widehat{\Delta r}^{\,k}_{i,t} = w_{2}^{\top}\,\phi\!\left(W_{1} x_{i,t} + b_{1}\right) + b_{2},
+\end{equation}
+shown here for a single hidden layer, where $W_{1}$ and $b_{1}$ are the weights and offsets of the hidden layer, $\phi$ is the rectified-linear activation, and $w_{2}$ and $b_{2}$ form the output. The activation lets the network represent nonlinear relationships. It is trained by gradient descent with the Adam optimiser, with a small weight penalty to limit overfitting. Its predictors are the base set of Section~\ref{sec:predictors}, without the interaction terms, standardised inside the fold.
+
+The architecture is chosen per fold from one hidden layer of sixteen units, one layer of thirty-two units, or two layers of thirty-two and sixteen units. The network is trained for a fixed budget of iterations rather than stopping early, so that it uses the whole training fold and sets no part of it aside at random. Once an architecture is chosen, it is refit under three random seeds to report the spread that the random initialisation introduces. The network is the most flexible single-target model, and it is included as a robustness comparator, to test whether added capacity improves prediction on a sample of this size. The selection procedure is described in Section~\ref{sec:tuning}.
+
+\section{Joint-Output Learning}\label{sec:joint}
+
+The models so far predict one target at a time. A final model predicts the corporate and household lending-rate changes together. It is set apart from the model suite because it changes what is predicted, two targets at once rather than one, rather than the form of the relationship. This addresses the third subquestion, whether modelling the two jointly improves accuracy over modelling each alone. The two rates respond to shared drivers, the policy rate, bank funding costs, and the condition of the banking system, so they move together, which is what makes sharing information across them potentially useful \citep{altavilla2020,caruana1997}.
+
+The joint model is a multi-task elastic net \citep{sklearn_multitask_elasticnet}. It estimates the coefficients for both targets at once, on a shared set of predictors, and it ties the two equations together through the penalty. The shared predictors are the base families of Section~\ref{sec:predictors} together with the lagged level and lagged change of both targets, so that each equation can draw on the other target's recent history. The interaction terms are not used. The estimate minimises a penalised error taken across both targets,
+\begin{equation}\label{eq:multitask}
+\hat{B} = \arg\min_{B}\ \frac{1}{2N}\,\lVert Y - X B \rVert_{F}^{2} + \alpha\Bigl( \rho\,\lVert B \rVert_{2,1} + \tfrac{1-\rho}{2}\,\lVert B \rVert_{F}^{2} \Bigr),
+\end{equation}
+where $Y$ holds the two target changes in its columns, $B$ holds one coefficient vector per target, and $\lVert\cdot\rVert_{F}$ is the Frobenius norm. The term $\lVert B \rVert_{2,1}$ sums, over the predictors, the length of each predictor's pair of coefficients,
+\begin{equation}\label{eq:l21}
+\lVert B \rVert_{2,1} = \sum_{j} \sqrt{\textstyle\sum_{k} B_{jk}^{2}}.
+\end{equation}
+This mixed norm couples the two equations, because it pushes a predictor's coefficients for both targets toward zero together. A predictor is therefore kept for both targets or dropped for both, which is the sense in which the two equations share structure \citep{liu2009,caruana1997}.
+
+The joint model uses the same grid as the elastic net, the penalty strength $\alpha$ in $\{0.001, 0.01, 0.1\}$ and the mix $\rho$ in $\{0.2, 0.8\}$. Because it fits both targets at once, a candidate is ranked by the mean of the two target-specific validation errors, and its accuracy is reported separately for each target rather than as a single combined figure.
+
+A single comparison between separate and joint fits would not show where any gain comes from, because the joint model differs from the single-target elastic net in more than one way. To isolate the source, the joint model is reached through a controlled sequence of six steps, each changing one thing from the step before, and each fit on the rows where both targets are present. The sequence begins with the original single-target elastic net, with its own-target interactions and separate fits. The next step removes the interactions, leaving the base predictors. The third step adds the other target's lagged history to each equation, while still fitting the two separately. The fourth step replaces the two separate fits with genuine joint estimation, using the mixed-norm penalty above. The fifth step also standardises each target inside the fold, since the corporate change varies more than the household change, as Chapter~\ref{chap:data} reports. The final step replaces the joint linear model with a neural network that has two outputs, one for each target. Comparing consecutive steps shows whether any improvement comes from dropping the interactions, from sharing the other target's history, from joint estimation, or from scaling the targets.
+
+\section{Evaluation}\label{sec:evaluation}
+
+This section sets out how the models are evaluated. It first defines the measures of accuracy, then the chronological split of the sample into training and test years, and finally the procedure that chooses each model's settings.
+
+\subsection{Evaluation metrics}\label{sec:metrics}
+
+Accuracy is measured by the error between the predicted and the actual monthly change. The primary measure is the root mean squared error, the square root of the average squared prediction error,
+\begin{equation}\label{eq:rmse}
+\mathrm{RMSE} = \sqrt{\frac{1}{N}\sum_{i,t}\bigl(\Delta r^{k}_{i,t} - \widehat{\Delta r}^{\,k}_{i,t}\bigr)^{2}},
+\end{equation}
+measured in percentage points and computed over the predictions from all test years pooled together. The root mean squared error penalises large misses more than small ones, which suits a target whose larger movements are the ones that matter.
+
+These larger movements occur around policy-rate changes. Accuracy is therefore reported first on the action-window months defined in Chapter~\ref{chap:data}, the month in which the policy rate changes and the three that follow. The root mean squared error over all months is reported as a secondary measure, to show whether accuracy on the active months comes at the expense of the quiet ones.
+
+A root mean squared error is easier to interpret against a benchmark than on its own. The out-of-sample $R^{2}$ compares a model's squared error with that of a benchmark,
+\begin{equation}\label{eq:r2os}
+R^{2}_{\mathrm{OS}} = 1 - \frac{\sum (\Delta r^{k}_{i,t} - \widehat{\Delta r}^{\,k}_{i,t})^{2}}{\sum (\Delta r^{k}_{i,t} - \widetilde{\Delta r}^{\,k}_{i,t})^{2}},
+\end{equation}
+where $\widetilde{\Delta r}$ is the benchmark prediction. A positive value means the model has a smaller error than the benchmark, and zero means the two are equal. The primary benchmark is ZeroChange, so the measure shows whether a model improves on predicting no change. A secondary version, labelled as such, uses the policy-lag fixed-effects regression as the benchmark, which shows whether a model improves on the transparent linear pass-through model and not only on the naive one.
+
+A pooled $R^{2}$ is also reported, as the share of the variance of the actual change that a model explains across the pooled predictions. All measures are reported separately for the corporate and the household target, since the two differ in scale and are never combined into a single figure.
+
+\subsection{Expanding-window evaluation}
+
+The models are evaluated out of sample, and how the sample is divided matters. A standard approach splits the observations at random into a training set and a test set. In a panel that runs over time, this is unsound, because a random split places later months in the training set and earlier months in the test set, which lets a model learn from the future to predict the past \citep{cerqua2025}. The evaluation here is therefore ordered in time, so that a model is always trained on earlier months and tested on later ones.
+
+The division follows an expanding window. The first test year is 2013, and a model is trained on all months before it and tested on the twelve months of 2013. The window then grows one year at a time, so the training set comes to include 2013 while the test year becomes 2014, and onward until the training set ends in 2024 and the test year is 2025. This produces thirteen outer test years, each predicted by a model that has seen only the months before it \citep{tashman2000}. Figure~\ref{fig:evaluation_timeline} shows the expanding window across the sample.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/methodology/evaluation_timeline.pdf}
+\caption{The expanding-window evaluation. Each row is one of the thirteen test years. A model is trained only on the months before its test year (blue) and evaluated on that year (red), so the training window grows over time.}
+\label{fig:evaluation_timeline}
+\end{figure}
+
+Each model produces a prediction for every month of its test year. The predictions from all thirteen test years are then pooled into a single set and scored together. This pooling, rather than averaging a separate score for each year, gives every month equal weight, so a year with fewer observations does not count for as much as a full one. Because training uses only the months in which a country's lending rate is observed, a country with a shorter history simply contributes fewer training months, and it is scored only in the months where its actual change exists.
+
+These predictions are made one month at a time. For the 2023 test year, for example, the model predicts the change in January, then in February, and so on through December, each as a separate prediction. Every prediction uses the actual values from the months before it, so the model is never asked to forecast a whole year at once.
+
+\subsection{Tuning by nested validation}\label{sec:tuning}
+
+Several models have hyperparameters, the settings that are fixed before fitting rather than learned from the data. Section~\ref{sec:models} listed, for each such model, a small set of candidate values, where a candidate is one combination of those values, for example a particular penalty strength and mix for the elastic net or a particular depth and number of trees for a boosted-tree model. This section explains how one candidate is chosen for each model. The choice cannot use the test year, so it is made by a second split inside the training data. For each outer test year, the three years immediately before it serve as inner validation years.
+
+The procedure mirrors the expanding window, one level in. Each candidate is tried in turn. For a given candidate and a given inner year, the model is fit with that candidate on the months before the inner year and used to predict it. The candidate is scored by the root mean squared error on the action-window months of the inner year, and its scores are averaged over the three inner years. The candidate with the lowest mean error is selected for that model and fold.
+
+Some inner years contain too few action-window months to score reliably, because the policy rate was unchanged for long stretches between 2017 and 2021. When an inner year holds fewer than nineteen action-window observations, which is one month across the nineteen countries, that year is scored on all of its months instead. This keeps the selection from resting on a handful of observations.
+
+Once a setting is selected, the model is refit on the full training block before the test year and used to predict it. Because the inner validation years lie entirely within the training data, the test year never influences the chosen setting. Figure~\ref{fig:inner_validation} shows the inner validation for a single outer fold.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/methodology/inner_validation.pdf}
+\caption{Nested validation for a single outer fold. The three years before the test year serve as inner validation, each predicted from the years that precede it, and the setting with the lowest mean action-window error is refit on the full training block before the test year is predicted.}
+\label{fig:inner_validation}
+\end{figure}
+
+For the gradient-boosted trees, the way the settings are searched is itself examined. Three searches are compared, each restricted to the same inner validation years. The first is the fixed grid of candidates from Section~\ref{sec:models}, which serves as a reference rather than an equal-budget search. The second is a Bayesian search that proposes settings in sequence from the results so far \citep{akiba2019}. The third is an alternative sample-efficient search over the same space \citep{marsopt_docs}. The two adaptive searches are given the same space and the same small budget of trials, so the comparison shows whether a more thorough search changes the tree result.
+
+\section{Model Interpretation}\label{sec:interpretation}
+
+The comparison of accuracy shows which models predict well, but not which predictors drive their predictions. This section sets out how the trained models are examined for the importance of each predictor, and it describes the methods only. The results belong to Chapter~\ref{chap:res}, which answers the second subquestion. The examination uses the models fitted for the final test year, which are trained on the longest span of data.
+
+The methods differ by model, because each model exposes its predictors in a different way. For the elastic net, the standardised coefficients give both the direction and the size of each predictor's linear effect. These are paired with the mean absolute contribution of each predictor, the average over the test rows of the absolute product of its coefficient and its value, which measures how far the predictor moves the prediction in practice. For the gradient-boosted trees, which have no coefficients, importance is measured by SHAP values, an additive attribution that divides each prediction among the predictors \citep{lundberg2017}. The mean absolute SHAP value of a predictor then summarises its influence across the test rows. For the explainable boosting machine, the fitted shape functions are read directly, and each is summarised by its global importance \citep{nori2019}.
+
+These measures cannot be compared across models on their raw scale, because a coefficient, a contribution, and a SHAP value are different quantities. Before any comparison of which predictors matter most, the magnitudes are normalised within each model, so that the comparison is one of rank and relative size rather than absolute value. Correlated predictors complicate even this, since a model can divide importance among predictors that move together, and the attribution then shifts between them.
+
+A final point sets the limit of these methods. They describe how a fitted model uses its predictors, which is its behaviour, and not what causes lending rates to move. The thesis predicts rather than explains. Even the models with coefficients estimate associations between the predictors and the target, not causal effects, because the predictors are observational and correlated and the design includes no strategy for identifying cause. The interpretation accordingly identifies the predictors a model relies on, not the channels through which policy reaches lending rates.
+
+\section{Implementation and Reproducibility}\label{sec:implementation}
+
+The models are implemented in Python 3.13.11, and a fixed random seed, set to 42, governs every step that draws on randomness, so that a rerun reproduces the same results. The linear models, the elastic net, the multilayer perceptron, and the multi-task elastic net use scikit-learn \citep{sklearn_mlp,sklearn_multitask_elasticnet}. The gradient-boosted trees use XGBoost \citep{chen2016} and LightGBM \citep{ke2017}, the explainable boosting machine uses the InterpretML library \citep{nori2019}, and the attribution for the trees uses the SHAP library \citep{lundberg2017}. The search comparison uses Optuna \citep{akiba2019} and MARSopt \citep{marsopt_docs}.

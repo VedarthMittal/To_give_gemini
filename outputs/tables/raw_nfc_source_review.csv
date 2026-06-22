@@ -1,0 +1,3 @@
+country,review_month,raw_ecb_key,prior_month_level,review_month_level,next_month_level,panel_monthly_change,raw_obs_status,raw_obs_conf,review_outcome
+MT,2023-09,MIR.M.MT.B.A2I.AM.R.A.2240.EUR.N,6.05,4.09,5.18,-1.96,A,F,genuine_value_in_downloaded_ecb_mir_source
+IE,2024-09,MIR.M.IE.B.A2I.AM.R.A.2240.EUR.N,5.72,4.41,5.13,-1.31,A,F,genuine_value_in_downloaded_ecb_mir_source

@@ -1,0 +1,41 @@
+\begin{longtable}{lrrrll}
+\caption{Missingness counts and likely data reasons in the final panel.} \label{tab:missingness_with_reason} \\
+\toprule
+variable & missing\_rows & non\_missing\_rows & missing\_percent & main\_reason & modeling\_handling \\
+\midrule
+\endfirsthead
+\caption[]{Missingness counts and likely data reasons in the final panel.} \\
+\toprule
+variable & missing\_rows & non\_missing\_rows & missing\_percent & main\_reason & modeling\_handling \\
+\midrule
+\endhead
+\midrule
+\multicolumn{6}{r}{Continued on next page} \\
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+npl\_ratio & 1380 & 3864 & 26.320000 & World Bank annual coverage is incomplete, especially in earlier years and for some country-years. & Drop only when the target itself is missing; handle feature missingness inside each training fold. \\
+capital\_ratio & 1308 & 3936 & 24.940000 & World Bank annual coverage is incomplete, especially in earlier years and for some country-years. & Drop only when the target itself is missing; handle feature missingness inside each training fold. \\
+hhi & 612 & 4632 & 11.670000 & Early annual observations are unavailable before the first usable lagged HHI value. & Drop only when the target itself is missing; handle feature missingness inside each training fold. \\
+dlending\_rate\_hh & 499 & 4745 & 9.520000 & Missing when the rate level is missing and for the first observed lending-rate month in each country. & Drop only when the target itself is missing; handle feature missingness inside each training fold. \\
+dlending\_rate\_nfc & 499 & 4745 & 9.520000 & Missing when the rate level is missing and for the first observed lending-rate month in each country. & Drop only when the target itself is missing; handle feature missingness inside each training fold. \\
+lending\_rate\_hh & 480 & 4764 & 9.150000 & Mostly missing before euro adoption or before rate series availability for later entrants. & Drop only when the target itself is missing; handle feature missingness inside each training fold. \\
+lending\_rate\_nfc & 480 & 4764 & 9.150000 & Mostly missing before euro adoption or before rate series availability for later entrants. & Drop only when the target itself is missing; handle feature missingness inside each training fold. \\
+log\_loan\_to\_gdp & 275 & 4969 & 5.240000 & Missing where the aligned loan stock or GDP denominator is unavailable. & Drop only when the target itself is missing; handle feature missingness inside each training fold. \\
+hicp\_yoy & 228 & 5016 & 4.350000 & First twelve months per country are missing because year-on-year inflation requires a 12-month comparison. & Drop only when the target itself is missing; handle feature missingness inside each training fold. \\
+sovereign\_spread & 210 & 5034 & 4.000000 & Missing where country sovereign yield data or the German reference yield is unavailable. & Drop only when the target itself is missing; handle feature missingness inside each training fold. \\
+euribor\_vol & 38 & 5206 & 0.720000 & Missing for the first two months in each country because a three-month rolling window is required. & Drop only when the target itself is missing; handle feature missingness inside each training fold. \\
+capital\_stale & 0 & 5244 & 0.000000 & Complete because it is derived from capital-ratio alignment status. & Drop only when the target itself is missing; handle feature missingness inside each training fold. \\
+country & 0 & 5244 & 0.000000 & Complete by construction. & Drop only when the target itself is missing; handle feature missingness inside each training fold. \\
+date & 0 & 5244 & 0.000000 & Complete by construction. & Drop only when the target itself is missing; handle feature missingness inside each training fold. \\
+dpolicy\_rate & 0 & 5244 & 0.000000 & First monthly change is set to zero in the repaired panel. & Drop only when the target itself is missing; handle feature missingness inside each training fold. \\
+euribor\_3m & 0 & 5244 & 0.000000 & Complete in the final panel. & Drop only when the target itself is missing; handle feature missingness inside each training fold. \\
+gdp\_growth & 0 & 5244 & 0.000000 & Complete after quarterly publication-lag alignment. & Drop only when the target itself is missing; handle feature missingness inside each training fold. \\
+hhi\_imputed & 0 & 5244 & 0.000000 & Complete because it is derived from HHI alignment status. & Drop only when the target itself is missing; handle feature missingness inside each training fold. \\
+is\_action\_window & 0 & 5244 & 0.000000 & Complete because it is derived from complete policy-rate changes. & Drop only when the target itself is missing; handle feature missingness inside each training fold. \\
+is\_zlb\_era & 0 & 5244 & 0.000000 & Complete because it is date-derived. & Drop only when the target itself is missing; handle feature missingness inside each training fold. \\
+npl\_stale & 0 & 5244 & 0.000000 & Complete because it is derived from NPL alignment status. & Drop only when the target itself is missing; handle feature missingness inside each training fold. \\
+policy\_rate & 0 & 5244 & 0.000000 & Common ECB series is complete after monthly conversion. & Drop only when the target itself is missing; handle feature missingness inside each training fold. \\
+unemployment & 0 & 5244 & 0.000000 & Complete in the final panel. & Drop only when the target itself is missing; handle feature missingness inside each training fold. \\
+\end{longtable}

@@ -1,0 +1,903 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/6eg9pu",
+    "id": "6eg9pu",
+    "slide": 5,
+    "layoutId": "0797b449-75f7-42cb-951f-b2e013ba2ac7",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "9190a550-e8dc-4c93-9021-03c65002d86e",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "Aptos",
+      "Aptos Display"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "0797b449-75f7-42cb-951f-b2e013ba2ac7",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "9190a550-e8dc-4c93-9021-03c65002d86e",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "9190a550-e8dc-4c93-9021-03c65002d86e",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gr2p8nqx",
+      "id": "1",
+      "bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "#FBFCFE",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/r65wjudg",
+      "id": "2",
+      "bbox": [
+        64,
+        42,
+        420,
+        20
+      ],
+      "geometry": "rect",
+      "text": "DESIGN CHECKS",
+      "textPreview": "DESIGN CHECKS",
+      "resolvedFontSize": 10,
+      "resolvedTextStyle": {
+        "fontSize": 10,
+        "typeface": "Aptos",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "DESIGN CHECKS"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "DESIGN CHECKS",
+          "runs": [
+            {
+              "index": 1,
+              "text": "DESIGN CHECKS",
+              "fontSize": 10,
+              "typeface": "Aptos",
+              "color": "#275EFE",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ylc7u54z",
+      "id": "3",
+      "bbox": [
+        1140,
+        42,
+        72,
+        20
+      ],
+      "geometry": "rect",
+      "text": "05",
+      "textPreview": "05",
+      "resolvedFontSize": 10,
+      "resolvedTextStyle": {
+        "fontSize": 10,
+        "typeface": "Aptos",
+        "bold": true,
+        "alignment": "right"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "05"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "05",
+          "runs": [
+            {
+              "index": 1,
+              "text": "05",
+              "fontSize": 10,
+              "typeface": "Aptos",
+              "color": "#657080",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5o7qpg3e",
+      "id": "4",
+      "bbox": [
+        64,
+        74,
+        1152,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "#E7EBF0",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/g3ex0nux",
+      "id": "5",
+      "bbox": [
+        64,
+        92,
+        950,
+        88
+      ],
+      "geometry": "rect",
+      "text": "The implementation directly addresses the panel and output-design concerns.",
+      "textPreview": "The implementation directly addresses the panel and output-design concerns.",
+      "resolvedFontSize": 34,
+      "resolvedTextStyle": {
+        "fontSize": 34,
+        "typeface": "Aptos Display",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "The implementation directly addresses the panel and"
+          },
+          {
+            "index": 2,
+            "text": "output-design concerns."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "The implementation directly addresses the panel and output-design concerns.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "The implementation directly addresses the panel and output-design concerns.",
+              "fontSize": 34,
+              "typeface": "Aptos Display",
+              "color": "#17202A",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nih4byhg",
+      "id": "6",
+      "bbox": [
+        86,
+        210,
+        320,
+        190
+      ],
+      "geometry": "rect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#E7EBF0",
+      "lineWidth": 1
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/yxobm58z",
+      "id": "7",
+      "bbox": [
+        86,
+        210,
+        5,
+        190
+      ],
+      "geometry": "rect",
+      "fillColor": "#275EFE",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9s36hcrm",
+      "id": "8",
+      "bbox": [
+        108,
+        228,
+        276,
+        24
+      ],
+      "geometry": "rect",
+      "text": "Panel + XGBoost",
+      "textPreview": "Panel + XGBoost",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "fontSize": 15,
+        "typeface": "Aptos",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Panel + XGBoost"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Panel + XGBoost",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Panel + XGBoost",
+              "fontSize": 15,
+              "typeface": "Aptos",
+              "color": "#17202A",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/g7adsji5",
+      "id": "9",
+      "bbox": [
+        108,
+        260,
+        276,
+        124
+      ],
+      "geometry": "rect",
+      "text": "XGBoost can accept the feature matrix, but it is not a panel estimator. The design uses calendar-time folds, country indicators, and lagged features.",
+      "textPreview": "XGBoost can accept the feature matrix, but it is not a panel estimator. The design uses calendar-time folds, country indicators, and lagg...",
+      "resolvedFontSize": 12.51,
+      "resolvedTextStyle": {
+        "fontSize": 12.51,
+        "typeface": "Aptos",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "XGBoost can accept the feature matrix, but it is not a"
+          },
+          {
+            "index": 2,
+            "text": "panel estimator. The design uses calendar-time folds,"
+          },
+          {
+            "index": 3,
+            "text": "country indicators, and lagged features."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "XGBoost can accept the feature matrix, but it is not a panel estimator. The design uses calendar-time folds, country indicators, and lagged features.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "XGBoost can accept the feature matrix, but it is not a panel estimator. The design uses calendar-time folds, country indicators, and lagged features.",
+              "fontSize": 12.51,
+              "typeface": "Aptos",
+              "color": "#657080"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/y1kre1w7",
+      "id": "10",
+      "bbox": [
+        456,
+        210,
+        320,
+        190
+      ],
+      "geometry": "rect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#E7EBF0",
+      "lineWidth": 1
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/rmhk3q5o",
+      "id": "11",
+      "bbox": [
+        456,
+        210,
+        5,
+        190
+      ],
+      "geometry": "rect",
+      "fillColor": "#138A72",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/g7adsji5",
+      "id": "12",
+      "bbox": [
+        478,
+        228,
+        276,
+        24
+      ],
+      "geometry": "rect",
+      "text": "Two scalar targets",
+      "textPreview": "Two scalar targets",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "fontSize": 15,
+        "typeface": "Aptos",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Two scalar targets"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Two scalar targets",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Two scalar targets",
+              "fontSize": 15,
+              "typeface": "Aptos",
+              "color": "#17202A",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9s36hcrm",
+      "id": "13",
+      "bbox": [
+        478,
+        260,
+        276,
+        124
+      ],
+      "geometry": "rect",
+      "text": "NFC and household rates are modeled separately with the same pipeline. NFC remains primary; household is the parallel comparison.",
+      "textPreview": "NFC and household rates are modeled separately with the same pipeline. NFC remains primary; household is the parallel comparison.",
+      "resolvedFontSize": 12.51,
+      "resolvedTextStyle": {
+        "fontSize": 12.51,
+        "typeface": "Aptos",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "NFC and household rates are modeled separately with"
+          },
+          {
+            "index": 2,
+            "text": "the same pipeline. NFC remains primary; household is"
+          },
+          {
+            "index": 3,
+            "text": "the parallel comparison."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "NFC and household rates are modeled separately with the same pipeline. NFC remains primary; household is the parallel comparison.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "NFC and household rates are modeled separately with the same pipeline. NFC remains primary; household is the parallel comparison.",
+              "fontSize": 12.51,
+              "typeface": "Aptos",
+              "color": "#657080"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/yd0z6103",
+      "id": "14",
+      "bbox": [
+        826,
+        210,
+        320,
+        190
+      ],
+      "geometry": "rect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#E7EBF0",
+      "lineWidth": 1
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/rytsvu9k",
+      "id": "15",
+      "bbox": [
+        826,
+        210,
+        5,
+        190
+      ],
+      "geometry": "rect",
+      "fillColor": "#D95D39",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gfmlkjm1",
+      "id": "16",
+      "bbox": [
+        848,
+        228,
+        276,
+        24
+      ],
+      "geometry": "rect",
+      "text": "Interpretability",
+      "textPreview": "Interpretability",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "fontSize": 15,
+        "typeface": "Aptos",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Interpretability"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Interpretability",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Interpretability",
+              "fontSize": 15,
+              "typeface": "Aptos",
+              "color": "#17202A",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/90je9cvi",
+      "id": "17",
+      "bbox": [
+        848,
+        260,
+        276,
+        124
+      ],
+      "geometry": "rect",
+      "text": "SHAP is applied to scalar-output tree models. EBM provides native term functions. Both explain model behavior, not causality.",
+      "textPreview": "SHAP is applied to scalar-output tree models. EBM provides native term functions. Both explain model behavior, not causality.",
+      "resolvedFontSize": 12.51,
+      "resolvedTextStyle": {
+        "fontSize": 12.51,
+        "typeface": "Aptos",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "SHAP is applied to scalar-output tree models. EBM"
+          },
+          {
+            "index": 2,
+            "text": "provides native term functions. Both explain model"
+          },
+          {
+            "index": 3,
+            "text": "behavior, not causality."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "SHAP is applied to scalar-output tree models. EBM provides native term functions. Both explain model behavior, not causality.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "SHAP is applied to scalar-output tree models. EBM provides native term functions. Both explain model behavior, not causality.",
+              "fontSize": 12.51,
+              "typeface": "Aptos",
+              "color": "#657080"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ylc7u54z",
+      "id": "18",
+      "bbox": [
+        100,
+        468,
+        240,
+        20
+      ],
+      "geometry": "rect",
+      "text": "Practical implication",
+      "textPreview": "Practical implication",
+      "resolvedFontSize": 13,
+      "resolvedTextStyle": {
+        "fontSize": 13,
+        "typeface": "Aptos",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Practical implication"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Practical implication",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Practical implication",
+              "fontSize": 13,
+              "typeface": "Aptos",
+              "color": "#275EFE",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/r65wjudg",
+      "id": "19",
+      "bbox": [
+        100,
+        502,
+        940,
+        44
+      ],
+      "geometry": "rect",
+      "text": "The design avoids random panel leakage and avoids multi-output SHAP ambiguity by using two separate scalar prediction tasks.",
+      "textPreview": "The design avoids random panel leakage and avoids multi-output SHAP ambiguity by using two separate scalar prediction tasks.",
+      "resolvedFontSize": 21,
+      "resolvedTextStyle": {
+        "fontSize": 21,
+        "typeface": "Aptos",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "The design avoids random panel leakage and avoids multi-output SHAP ambiguity by using two separate"
+          },
+          {
+            "index": 2,
+            "text": "scalar prediction tasks."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "The design avoids random panel leakage and avoids multi-output SHAP ambiguity by using two separate scalar prediction tasks.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "The design avoids random panel leakage and avoids multi-output SHAP ambiguity by using two separate scalar prediction tasks.",
+              "fontSize": 21,
+              "typeface": "Aptos",
+              "color": "#17202A",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fa9w3m94",
+      "id": "20",
+      "bbox": [
+        64,
+        666,
+        1152,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "#E7EBF0",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qpg3ex0n",
+      "id": "21",
+      "bbox": [
+        64,
+        682,
+        760,
+        18
+      ],
+      "geometry": "rect",
+      "text": "Vedarth Mittal | MSc Thesis | Supervision Meeting",
+      "textPreview": "Vedarth Mittal | MSc Thesis | Supervision Meeting",
+      "resolvedFontSize": 9.51,
+      "resolvedTextStyle": {
+        "fontSize": 9.51,
+        "typeface": "Aptos",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Vedarth Mittal | MSc Thesis | Supervision Meeting"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Vedarth Mittal | MSc Thesis | Supervision Meeting",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Vedarth Mittal | MSc Thesis | Supervision Meeting",
+              "fontSize": 9.51,
+              "typeface": "Aptos",
+              "color": "#657080"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 22,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xczed8v6",
+      "id": "22",
+      "bbox": [
+        842,
+        682,
+        374,
+        18
+      ],
+      "geometry": "rect",
+      "text": "Predictive benchmarking, not causal identification",
+      "textPreview": "Predictive benchmarking, not causal identification",
+      "resolvedFontSize": 9.51,
+      "resolvedTextStyle": {
+        "fontSize": 9.51,
+        "typeface": "Aptos",
+        "alignment": "right"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Predictive benchmarking, not causal identification"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Predictive benchmarking, not causal identification",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Predictive benchmarking, not causal identification",
+              "fontSize": 9.51,
+              "typeface": "Aptos",
+              "color": "#657080"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}

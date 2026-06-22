@@ -1,0 +1,15 @@
+pandas
+numpy
+requests
+matplotlib
+seaborn
+jupyter
+scikit-learn
+statsmodels
+python-dotenv
+xgboost
+lightgbm
+interpret
+shap
+optuna
+marsopt

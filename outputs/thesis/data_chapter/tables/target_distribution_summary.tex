@@ -1,0 +1,13 @@
+\begin{table}
+\caption{Descriptive distribution diagnostics for policy-rate and lending-rate changes.}
+\label{tab:target_distribution_summary}
+\begin{tabular}{llrrrrrrrrrrrrrrr}
+\toprule
+variable & analysis\_unit & n & missing\_rows & mean & std & min & p1 & p5 & p25 & p50 & p75 & p95 & p99 & max & skewness & kurtosis \\
+\midrule
+dpolicy\_rate & unique months & 276 & 0 & -0.002174 & 0.150075 & -0.750000 & -0.500000 & -0.250000 & 0.000000 & 0.000000 & 0.000000 & 0.250000 & 0.500000 & 0.750000 & 0.129116 & 9.858862 \\
+dlending\_rate\_nfc & country-month rows & 4745 & 499 & -0.002932 & 0.247624 & -1.960000 & -0.715600 & -0.410000 & -0.110000 & 0.000000 & 0.110000 & 0.380000 & 0.735600 & 1.250000 & -0.216548 & 4.261158 \\
+dlending\_rate\_hh & country-month rows & 4745 & 499 & -0.005170 & 0.117917 & -0.900000 & -0.365600 & -0.180000 & -0.050000 & -0.010000 & 0.050000 & 0.180000 & 0.315600 & 0.690000 & -0.594894 & 7.357203 \\
+\bottomrule
+\end{tabular}
+\end{table}

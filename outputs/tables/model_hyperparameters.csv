@@ -1,0 +1,209 @@
+target,model,test_year,selected_hyperparameters,mean_inner_rmse,notes
+hh,ZeroChange,2013,{},,No hyperparameters.
+hh,PolicyLagFE_OLS,2013,{},,Country fixed effects with policy-rate-change lags.
+hh,ECM_policy,2013,"{""fold_specific_ect"": true, ""long_run_beta"": 0.6123082144050994, ""reference_rate"": ""policy_rate""}",,Long-run ECT estimated only inside outer training fold.
+hh,ECM_euribor,2013,"{""fold_specific_ect"": true, ""long_run_beta"": 0.47915643919287043, ""reference_rate"": ""euribor_3m""}",,Long-run ECT estimated only inside outer training fold.
+hh,ElasticNet,2013,"{""alpha"": 0.1, ""l1_ratio"": 0.2}",0.09668379893323763,Selected by date-based inner validation.
+hh,EBM,2013,"{""interactions"": 0, ""learning_rate"": 0.04, ""max_bins"": 128, ""max_leaves"": 2}",0.10346110766587173,Selected by date-based inner validation.
+hh,XGBoost,2013,"{""colsample_bytree"": 0.85, ""learning_rate"": 0.04, ""max_depth"": 2, ""min_child_weight"": 1.0, ""n_estimators"": 120, ""reg_lambda"": 5.0, ""subsample"": 0.85}",0.09852979344400825,Selected by date-based inner validation.
+hh,LightGBM,2013,"{""colsample_bytree"": 0.9, ""learning_rate"": 0.03, ""max_depth"": 4, ""min_child_samples"": 20, ""n_estimators"": 180, ""num_leaves"": 15, ""reg_lambda"": 10.0, ""subsample"": 0.9}",0.09857645818285445,Selected by date-based inner validation.
+hh,ZeroChange,2014,{},,No hyperparameters.
+hh,PolicyLagFE_OLS,2014,{},,Country fixed effects with policy-rate-change lags.
+hh,ECM_policy,2014,"{""fold_specific_ect"": true, ""long_run_beta"": 0.618832093212383, ""reference_rate"": ""policy_rate""}",,Long-run ECT estimated only inside outer training fold.
+hh,ECM_euribor,2014,"{""fold_specific_ect"": true, ""long_run_beta"": 0.4823381950119615, ""reference_rate"": ""euribor_3m""}",,Long-run ECT estimated only inside outer training fold.
+hh,ElasticNet,2014,"{""alpha"": 0.1, ""l1_ratio"": 0.2}",0.10596597545261364,Selected by date-based inner validation.
+hh,EBM,2014,"{""interactions"": 0, ""learning_rate"": 0.04, ""max_bins"": 128, ""max_leaves"": 2}",0.10866538254975999,Selected by date-based inner validation.
+hh,XGBoost,2014,"{""colsample_bytree"": 0.85, ""learning_rate"": 0.04, ""max_depth"": 2, ""min_child_weight"": 1.0, ""n_estimators"": 120, ""reg_lambda"": 5.0, ""subsample"": 0.85}",0.10643100667367429,Selected by date-based inner validation.
+hh,LightGBM,2014,"{""colsample_bytree"": 0.9, ""learning_rate"": 0.03, ""max_depth"": 4, ""min_child_samples"": 20, ""n_estimators"": 180, ""num_leaves"": 15, ""reg_lambda"": 10.0, ""subsample"": 0.9}",0.10680224528072611,Selected by date-based inner validation.
+hh,ZeroChange,2015,{},,No hyperparameters.
+hh,PolicyLagFE_OLS,2015,{},,Country fixed effects with policy-rate-change lags.
+hh,ECM_policy,2015,"{""fold_specific_ect"": true, ""long_run_beta"": 0.6198492818120713, ""reference_rate"": ""policy_rate""}",,Long-run ECT estimated only inside outer training fold.
+hh,ECM_euribor,2015,"{""fold_specific_ect"": true, ""long_run_beta"": 0.49799720761695276, ""reference_rate"": ""euribor_3m""}",,Long-run ECT estimated only inside outer training fold.
+hh,ElasticNet,2015,"{""alpha"": 0.1, ""l1_ratio"": 0.8}",0.109166287040107,Selected by date-based inner validation.
+hh,EBM,2015,"{""interactions"": 0, ""learning_rate"": 0.04, ""max_bins"": 128, ""max_leaves"": 2}",0.11886201765442589,Selected by date-based inner validation.
+hh,XGBoost,2015,"{""colsample_bytree"": 0.85, ""learning_rate"": 0.04, ""max_depth"": 2, ""min_child_weight"": 1.0, ""n_estimators"": 120, ""reg_lambda"": 5.0, ""subsample"": 0.85}",0.1122730888836329,Selected by date-based inner validation.
+hh,LightGBM,2015,"{""colsample_bytree"": 0.9, ""learning_rate"": 0.03, ""max_depth"": 4, ""min_child_samples"": 20, ""n_estimators"": 180, ""num_leaves"": 15, ""reg_lambda"": 10.0, ""subsample"": 0.9}",0.11279624913867788,Selected by date-based inner validation.
+hh,ZeroChange,2016,{},,No hyperparameters.
+hh,PolicyLagFE_OLS,2016,{},,Country fixed effects with policy-rate-change lags.
+hh,ECM_policy,2016,"{""fold_specific_ect"": true, ""long_run_beta"": 0.6546413288537494, ""reference_rate"": ""policy_rate""}",,Long-run ECT estimated only inside outer training fold.
+hh,ECM_euribor,2016,"{""fold_specific_ect"": true, ""long_run_beta"": 0.5324672098349555, ""reference_rate"": ""euribor_3m""}",,Long-run ECT estimated only inside outer training fold.
+hh,ElasticNet,2016,"{""alpha"": 0.1, ""l1_ratio"": 0.8}",0.1052993820073324,Selected by date-based inner validation.
+hh,EBM,2016,"{""interactions"": 0, ""learning_rate"": 0.04, ""max_bins"": 128, ""max_leaves"": 2}",0.1141757225441092,Selected by date-based inner validation.
+hh,XGBoost,2016,"{""colsample_bytree"": 0.9, ""learning_rate"": 0.03, ""max_depth"": 3, ""min_child_weight"": 2.0, ""n_estimators"": 180, ""reg_lambda"": 10.0, ""subsample"": 0.9}",0.10643195181690136,Selected by date-based inner validation.
+hh,LightGBM,2016,"{""colsample_bytree"": 0.9, ""learning_rate"": 0.03, ""max_depth"": 4, ""min_child_samples"": 20, ""n_estimators"": 180, ""num_leaves"": 15, ""reg_lambda"": 10.0, ""subsample"": 0.9}",0.10640554549310476,Selected by date-based inner validation.
+hh,ZeroChange,2017,{},,No hyperparameters.
+hh,PolicyLagFE_OLS,2017,{},,Country fixed effects with policy-rate-change lags.
+hh,ECM_policy,2017,"{""fold_specific_ect"": true, ""long_run_beta"": 0.69434717621132, ""reference_rate"": ""policy_rate""}",,Long-run ECT estimated only inside outer training fold.
+hh,ECM_euribor,2017,"{""fold_specific_ect"": true, ""long_run_beta"": 0.566322880627434, ""reference_rate"": ""euribor_3m""}",,Long-run ECT estimated only inside outer training fold.
+hh,ElasticNet,2017,"{""alpha"": 0.1, ""l1_ratio"": 0.8}",0.0941174275639325,Selected by date-based inner validation.
+hh,EBM,2017,"{""interactions"": 0, ""learning_rate"": 0.04, ""max_bins"": 128, ""max_leaves"": 2}",0.10136837244617292,Selected by date-based inner validation.
+hh,XGBoost,2017,"{""colsample_bytree"": 0.9, ""learning_rate"": 0.03, ""max_depth"": 3, ""min_child_weight"": 2.0, ""n_estimators"": 180, ""reg_lambda"": 10.0, ""subsample"": 0.9}",0.09330139456794184,Selected by date-based inner validation.
+hh,LightGBM,2017,"{""colsample_bytree"": 0.9, ""learning_rate"": 0.03, ""max_depth"": 4, ""min_child_samples"": 20, ""n_estimators"": 180, ""num_leaves"": 15, ""reg_lambda"": 10.0, ""subsample"": 0.9}",0.09349559197313546,Selected by date-based inner validation.
+hh,ZeroChange,2018,{},,No hyperparameters.
+hh,PolicyLagFE_OLS,2018,{},,Country fixed effects with policy-rate-change lags.
+hh,ECM_policy,2018,"{""fold_specific_ect"": true, ""long_run_beta"": 0.7251003782082173, ""reference_rate"": ""policy_rate""}",,Long-run ECT estimated only inside outer training fold.
+hh,ECM_euribor,2018,"{""fold_specific_ect"": true, ""long_run_beta"": 0.5916408219558268, ""reference_rate"": ""euribor_3m""}",,Long-run ECT estimated only inside outer training fold.
+hh,ElasticNet,2018,"{""alpha"": 0.1, ""l1_ratio"": 0.8}",0.08207137918965218,Selected by date-based inner validation.
+hh,EBM,2018,"{""interactions"": 0, ""learning_rate"": 0.04, ""max_bins"": 128, ""max_leaves"": 2}",0.08437763941116926,Selected by date-based inner validation.
+hh,XGBoost,2018,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.05, ""max_depth"": 4, ""min_child_weight"": 3.0, ""n_estimators"": 120, ""reg_lambda"": 1.0, ""subsample"": 0.8}",0.08064513607028465,Selected by date-based inner validation.
+hh,LightGBM,2018,"{""colsample_bytree"": 0.9, ""learning_rate"": 0.03, ""max_depth"": 4, ""min_child_samples"": 20, ""n_estimators"": 180, ""num_leaves"": 15, ""reg_lambda"": 10.0, ""subsample"": 0.9}",0.08051340420390807,Selected by date-based inner validation.
+hh,ZeroChange,2019,{},,No hyperparameters.
+hh,PolicyLagFE_OLS,2019,{},,Country fixed effects with policy-rate-change lags.
+hh,ECM_policy,2019,"{""fold_specific_ect"": true, ""long_run_beta"": 0.7505883614393152, ""reference_rate"": ""policy_rate""}",,Long-run ECT estimated only inside outer training fold.
+hh,ECM_euribor,2019,"{""fold_specific_ect"": true, ""long_run_beta"": 0.6126050401882867, ""reference_rate"": ""euribor_3m""}",,Long-run ECT estimated only inside outer training fold.
+hh,ElasticNet,2019,"{""alpha"": 0.1, ""l1_ratio"": 0.8}",0.06980938260229257,Selected by date-based inner validation.
+hh,EBM,2019,"{""interactions"": 5, ""learning_rate"": 0.03, ""max_bins"": 128, ""max_leaves"": 3}",0.07191769812698741,Selected by date-based inner validation.
+hh,XGBoost,2019,"{""colsample_bytree"": 0.9, ""learning_rate"": 0.03, ""max_depth"": 3, ""min_child_weight"": 2.0, ""n_estimators"": 180, ""reg_lambda"": 10.0, ""subsample"": 0.9}",0.06863192179433605,Selected by date-based inner validation.
+hh,LightGBM,2019,"{""colsample_bytree"": 0.9, ""learning_rate"": 0.03, ""max_depth"": 4, ""min_child_samples"": 20, ""n_estimators"": 180, ""num_leaves"": 15, ""reg_lambda"": 10.0, ""subsample"": 0.9}",0.06797001227220019,Selected by date-based inner validation.
+hh,ZeroChange,2020,{},,No hyperparameters.
+hh,PolicyLagFE_OLS,2020,{},,Country fixed effects with policy-rate-change lags.
+hh,ECM_policy,2020,"{""fold_specific_ect"": true, ""long_run_beta"": 0.774466533370205, ""reference_rate"": ""policy_rate""}",,Long-run ECT estimated only inside outer training fold.
+hh,ECM_euribor,2020,"{""fold_specific_ect"": true, ""long_run_beta"": 0.6318579338255048, ""reference_rate"": ""euribor_3m""}",,Long-run ECT estimated only inside outer training fold.
+hh,ElasticNet,2020,"{""alpha"": 0.1, ""l1_ratio"": 0.8}",0.06891218000803445,Selected by date-based inner validation.
+hh,EBM,2020,"{""interactions"": 5, ""learning_rate"": 0.03, ""max_bins"": 128, ""max_leaves"": 3}",0.06916549482629773,Selected by date-based inner validation.
+hh,XGBoost,2020,"{""colsample_bytree"": 0.9, ""learning_rate"": 0.03, ""max_depth"": 3, ""min_child_weight"": 2.0, ""n_estimators"": 180, ""reg_lambda"": 10.0, ""subsample"": 0.9}",0.0680488890514258,Selected by date-based inner validation.
+hh,LightGBM,2020,"{""colsample_bytree"": 0.9, ""learning_rate"": 0.03, ""max_depth"": 4, ""min_child_samples"": 20, ""n_estimators"": 180, ""num_leaves"": 15, ""reg_lambda"": 10.0, ""subsample"": 0.9}",0.06713652436327709,Selected by date-based inner validation.
+hh,ZeroChange,2021,{},,No hyperparameters.
+hh,PolicyLagFE_OLS,2021,{},,Country fixed effects with policy-rate-change lags.
+hh,ECM_policy,2021,"{""fold_specific_ect"": true, ""long_run_beta"": 0.8026266092537198, ""reference_rate"": ""policy_rate""}",,Long-run ECT estimated only inside outer training fold.
+hh,ECM_euribor,2021,"{""fold_specific_ect"": true, ""long_run_beta"": 0.6540957901463553, ""reference_rate"": ""euribor_3m""}",,Long-run ECT estimated only inside outer training fold.
+hh,ElasticNet,2021,"{""alpha"": 0.1, ""l1_ratio"": 0.8}",0.07247452498271323,Selected by date-based inner validation.
+hh,EBM,2021,"{""interactions"": 5, ""learning_rate"": 0.03, ""max_bins"": 128, ""max_leaves"": 3}",0.07426357754896049,Selected by date-based inner validation.
+hh,XGBoost,2021,"{""colsample_bytree"": 0.9, ""learning_rate"": 0.03, ""max_depth"": 3, ""min_child_weight"": 2.0, ""n_estimators"": 180, ""reg_lambda"": 10.0, ""subsample"": 0.9}",0.07219944855805295,Selected by date-based inner validation.
+hh,LightGBM,2021,"{""colsample_bytree"": 0.9, ""learning_rate"": 0.03, ""max_depth"": 4, ""min_child_samples"": 20, ""n_estimators"": 180, ""num_leaves"": 15, ""reg_lambda"": 10.0, ""subsample"": 0.9}",0.07192032291132402,Selected by date-based inner validation.
+hh,ZeroChange,2022,{},,No hyperparameters.
+hh,PolicyLagFE_OLS,2022,{},,Country fixed effects with policy-rate-change lags.
+hh,ECM_policy,2022,"{""fold_specific_ect"": true, ""long_run_beta"": 0.8304554491974181, ""reference_rate"": ""policy_rate""}",,Long-run ECT estimated only inside outer training fold.
+hh,ECM_euribor,2022,"{""fold_specific_ect"": true, ""long_run_beta"": 0.675165979779422, ""reference_rate"": ""euribor_3m""}",,Long-run ECT estimated only inside outer training fold.
+hh,ElasticNet,2022,"{""alpha"": 0.1, ""l1_ratio"": 0.8}",0.06835404375912736,Selected by date-based inner validation.
+hh,EBM,2022,"{""interactions"": 5, ""learning_rate"": 0.03, ""max_bins"": 128, ""max_leaves"": 3}",0.07143449025708416,Selected by date-based inner validation.
+hh,XGBoost,2022,"{""colsample_bytree"": 0.9, ""learning_rate"": 0.03, ""max_depth"": 3, ""min_child_weight"": 2.0, ""n_estimators"": 180, ""reg_lambda"": 10.0, ""subsample"": 0.9}",0.06831501305819998,Selected by date-based inner validation.
+hh,LightGBM,2022,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.05, ""max_depth"": -1, ""min_child_samples"": 8, ""n_estimators"": 120, ""num_leaves"": 15, ""reg_lambda"": 1.0, ""subsample"": 0.8}",0.06796213478291711,Selected by date-based inner validation.
+hh,ZeroChange,2023,{},,No hyperparameters.
+hh,PolicyLagFE_OLS,2023,{},,Country fixed effects with policy-rate-change lags.
+hh,ECM_policy,2023,"{""fold_specific_ect"": true, ""long_run_beta"": 0.8371045306901317, ""reference_rate"": ""policy_rate""}",,Long-run ECT estimated only inside outer training fold.
+hh,ECM_euribor,2023,"{""fold_specific_ect"": true, ""long_run_beta"": 0.6790096471810756, ""reference_rate"": ""euribor_3m""}",,Long-run ECT estimated only inside outer training fold.
+hh,ElasticNet,2023,"{""alpha"": 0.01, ""l1_ratio"": 0.2}",0.10932610282677659,Selected by date-based inner validation.
+hh,EBM,2023,"{""interactions"": 5, ""learning_rate"": 0.03, ""max_bins"": 128, ""max_leaves"": 3}",0.12496319808546881,Selected by date-based inner validation.
+hh,XGBoost,2023,"{""colsample_bytree"": 0.85, ""learning_rate"": 0.04, ""max_depth"": 2, ""min_child_weight"": 1.0, ""n_estimators"": 120, ""reg_lambda"": 5.0, ""subsample"": 0.85}",0.15212099150952466,Selected by date-based inner validation.
+hh,LightGBM,2023,"{""colsample_bytree"": 0.85, ""learning_rate"": 0.04, ""max_depth"": 3, ""min_child_samples"": 12, ""n_estimators"": 120, ""num_leaves"": 7, ""reg_lambda"": 5.0, ""subsample"": 0.85}",0.15073325507376933,Selected by date-based inner validation.
+hh,ZeroChange,2024,{},,No hyperparameters.
+hh,PolicyLagFE_OLS,2024,{},,Country fixed effects with policy-rate-change lags.
+hh,ECM_policy,2024,"{""fold_specific_ect"": true, ""long_run_beta"": 0.7308760957094884, ""reference_rate"": ""policy_rate""}",,Long-run ECT estimated only inside outer training fold.
+hh,ECM_euribor,2024,"{""fold_specific_ect"": true, ""long_run_beta"": 0.6388189658047637, ""reference_rate"": ""euribor_3m""}",,Long-run ECT estimated only inside outer training fold.
+hh,ElasticNet,2024,"{""alpha"": 0.01, ""l1_ratio"": 0.8}",0.12079109847548203,Selected by date-based inner validation.
+hh,EBM,2024,"{""interactions"": 0, ""learning_rate"": 0.04, ""max_bins"": 128, ""max_leaves"": 2}",0.14353747087425534,Selected by date-based inner validation.
+hh,XGBoost,2024,"{""colsample_bytree"": 0.85, ""learning_rate"": 0.04, ""max_depth"": 2, ""min_child_weight"": 1.0, ""n_estimators"": 120, ""reg_lambda"": 5.0, ""subsample"": 0.85}",0.16370979225862675,Selected by date-based inner validation.
+hh,LightGBM,2024,"{""colsample_bytree"": 0.85, ""learning_rate"": 0.04, ""max_depth"": 3, ""min_child_samples"": 12, ""n_estimators"": 120, ""num_leaves"": 7, ""reg_lambda"": 5.0, ""subsample"": 0.85}",0.16252410101087297,Selected by date-based inner validation.
+hh,ZeroChange,2025,{},,No hyperparameters.
+hh,PolicyLagFE_OLS,2025,{},,Country fixed effects with policy-rate-change lags.
+hh,ECM_policy,2025,"{""fold_specific_ect"": true, ""long_run_beta"": 0.6379908688485229, ""reference_rate"": ""policy_rate""}",,Long-run ECT estimated only inside outer training fold.
+hh,ECM_euribor,2025,"{""fold_specific_ect"": true, ""long_run_beta"": 0.6038051171700825, ""reference_rate"": ""euribor_3m""}",,Long-run ECT estimated only inside outer training fold.
+hh,ElasticNet,2025,"{""alpha"": 0.001, ""l1_ratio"": 0.2}",0.13488808090341145,Selected by date-based inner validation.
+hh,EBM,2025,"{""interactions"": 0, ""learning_rate"": 0.04, ""max_bins"": 128, ""max_leaves"": 2}",0.15745044449181378,Selected by date-based inner validation.
+hh,XGBoost,2025,"{""colsample_bytree"": 0.85, ""learning_rate"": 0.04, ""max_depth"": 2, ""min_child_weight"": 1.0, ""n_estimators"": 120, ""reg_lambda"": 5.0, ""subsample"": 0.85}",0.1806472115583396,Selected by date-based inner validation.
+hh,LightGBM,2025,"{""colsample_bytree"": 0.85, ""learning_rate"": 0.04, ""max_depth"": 3, ""min_child_samples"": 12, ""n_estimators"": 120, ""num_leaves"": 7, ""reg_lambda"": 5.0, ""subsample"": 0.85}",0.18122836646330712,Selected by date-based inner validation.
+nfc,ZeroChange,2013,{},,No hyperparameters.
+nfc,PolicyLagFE_OLS,2013,{},,Country fixed effects with policy-rate-change lags.
+nfc,ECM_policy,2013,"{""fold_specific_ect"": true, ""long_run_beta"": 0.7087496131156497, ""reference_rate"": ""policy_rate""}",,Long-run ECT estimated only inside outer training fold.
+nfc,ECM_euribor,2013,"{""fold_specific_ect"": true, ""long_run_beta"": 0.5622049794509063, ""reference_rate"": ""euribor_3m""}",,Long-run ECT estimated only inside outer training fold.
+nfc,ElasticNet,2013,"{""alpha"": 0.01, ""l1_ratio"": 0.8}",0.2049796924464188,Selected by date-based inner validation.
+nfc,EBM,2013,"{""interactions"": 0, ""learning_rate"": 0.04, ""max_bins"": 128, ""max_leaves"": 2}",0.21268064131858044,Selected by date-based inner validation.
+nfc,XGBoost,2013,"{""colsample_bytree"": 0.85, ""learning_rate"": 0.04, ""max_depth"": 2, ""min_child_weight"": 1.0, ""n_estimators"": 120, ""reg_lambda"": 5.0, ""subsample"": 0.85}",0.20330019810052305,Selected by date-based inner validation.
+nfc,LightGBM,2013,"{""colsample_bytree"": 0.85, ""learning_rate"": 0.04, ""max_depth"": 3, ""min_child_samples"": 12, ""n_estimators"": 120, ""num_leaves"": 7, ""reg_lambda"": 5.0, ""subsample"": 0.85}",0.20913019033130886,Selected by date-based inner validation.
+nfc,ZeroChange,2014,{},,No hyperparameters.
+nfc,PolicyLagFE_OLS,2014,{},,Country fixed effects with policy-rate-change lags.
+nfc,ECM_policy,2014,"{""fold_specific_ect"": true, ""long_run_beta"": 0.6880540504317787, ""reference_rate"": ""policy_rate""}",,Long-run ECT estimated only inside outer training fold.
+nfc,ECM_euribor,2014,"{""fold_specific_ect"": true, ""long_run_beta"": 0.5415799410781301, ""reference_rate"": ""euribor_3m""}",,Long-run ECT estimated only inside outer training fold.
+nfc,ElasticNet,2014,"{""alpha"": 0.01, ""l1_ratio"": 0.8}",0.2182252489826956,Selected by date-based inner validation.
+nfc,EBM,2014,"{""interactions"": 0, ""learning_rate"": 0.04, ""max_bins"": 128, ""max_leaves"": 2}",0.2209107956998282,Selected by date-based inner validation.
+nfc,XGBoost,2014,"{""colsample_bytree"": 0.85, ""learning_rate"": 0.04, ""max_depth"": 2, ""min_child_weight"": 1.0, ""n_estimators"": 120, ""reg_lambda"": 5.0, ""subsample"": 0.85}",0.2177310048614376,Selected by date-based inner validation.
+nfc,LightGBM,2014,"{""colsample_bytree"": 0.9, ""learning_rate"": 0.03, ""max_depth"": 4, ""min_child_samples"": 20, ""n_estimators"": 180, ""num_leaves"": 15, ""reg_lambda"": 10.0, ""subsample"": 0.9}",0.2225802165303028,Selected by date-based inner validation.
+nfc,ZeroChange,2015,{},,No hyperparameters.
+nfc,PolicyLagFE_OLS,2015,{},,Country fixed effects with policy-rate-change lags.
+nfc,ECM_policy,2015,"{""fold_specific_ect"": true, ""long_run_beta"": 0.6650044298745907, ""reference_rate"": ""policy_rate""}",,Long-run ECT estimated only inside outer training fold.
+nfc,ECM_euribor,2015,"{""fold_specific_ect"": true, ""long_run_beta"": 0.5422401818203009, ""reference_rate"": ""euribor_3m""}",,Long-run ECT estimated only inside outer training fold.
+nfc,ElasticNet,2015,"{""alpha"": 0.01, ""l1_ratio"": 0.8}",0.23506019535188982,Selected by date-based inner validation.
+nfc,EBM,2015,"{""interactions"": 0, ""learning_rate"": 0.04, ""max_bins"": 128, ""max_leaves"": 2}",0.24309380437973171,Selected by date-based inner validation.
+nfc,XGBoost,2015,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.05, ""max_depth"": 4, ""min_child_weight"": 3.0, ""n_estimators"": 120, ""reg_lambda"": 1.0, ""subsample"": 0.8}",0.24286738759479723,Selected by date-based inner validation.
+nfc,LightGBM,2015,"{""colsample_bytree"": 0.9, ""learning_rate"": 0.03, ""max_depth"": 4, ""min_child_samples"": 20, ""n_estimators"": 180, ""num_leaves"": 15, ""reg_lambda"": 10.0, ""subsample"": 0.9}",0.24530326874440198,Selected by date-based inner validation.
+nfc,ZeroChange,2016,{},,No hyperparameters.
+nfc,PolicyLagFE_OLS,2016,{},,Country fixed effects with policy-rate-change lags.
+nfc,ECM_policy,2016,"{""fold_specific_ect"": true, ""long_run_beta"": 0.6907906984743573, ""reference_rate"": ""policy_rate""}",,Long-run ECT estimated only inside outer training fold.
+nfc,ECM_euribor,2016,"{""fold_specific_ect"": true, ""long_run_beta"": 0.5699231546548482, ""reference_rate"": ""euribor_3m""}",,Long-run ECT estimated only inside outer training fold.
+nfc,ElasticNet,2016,"{""alpha"": 0.001, ""l1_ratio"": 0.2}",0.24065552658340872,Selected by date-based inner validation.
+nfc,EBM,2016,"{""interactions"": 0, ""learning_rate"": 0.04, ""max_bins"": 128, ""max_leaves"": 2}",0.2494301208220616,Selected by date-based inner validation.
+nfc,XGBoost,2016,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.05, ""max_depth"": 4, ""min_child_weight"": 3.0, ""n_estimators"": 120, ""reg_lambda"": 1.0, ""subsample"": 0.8}",0.24324129863569074,Selected by date-based inner validation.
+nfc,LightGBM,2016,"{""colsample_bytree"": 0.9, ""learning_rate"": 0.03, ""max_depth"": 4, ""min_child_samples"": 20, ""n_estimators"": 180, ""num_leaves"": 15, ""reg_lambda"": 10.0, ""subsample"": 0.9}",0.24665134375745587,Selected by date-based inner validation.
+nfc,ZeroChange,2017,{},,No hyperparameters.
+nfc,PolicyLagFE_OLS,2017,{},,Country fixed effects with policy-rate-change lags.
+nfc,ECM_policy,2017,"{""fold_specific_ect"": true, ""long_run_beta"": 0.7281051053462877, ""reference_rate"": ""policy_rate""}",,Long-run ECT estimated only inside outer training fold.
+nfc,ECM_euribor,2017,"{""fold_specific_ect"": true, ""long_run_beta"": 0.601050915573369, ""reference_rate"": ""euribor_3m""}",,Long-run ECT estimated only inside outer training fold.
+nfc,ElasticNet,2017,"{""alpha"": 0.001, ""l1_ratio"": 0.8}",0.23784336348092353,Selected by date-based inner validation.
+nfc,EBM,2017,"{""interactions"": 5, ""learning_rate"": 0.03, ""max_bins"": 128, ""max_leaves"": 3}",0.2490719565312807,Selected by date-based inner validation.
+nfc,XGBoost,2017,"{""colsample_bytree"": 0.9, ""learning_rate"": 0.03, ""max_depth"": 3, ""min_child_weight"": 2.0, ""n_estimators"": 180, ""reg_lambda"": 10.0, ""subsample"": 0.9}",0.24592842766719988,Selected by date-based inner validation.
+nfc,LightGBM,2017,"{""colsample_bytree"": 0.9, ""learning_rate"": 0.03, ""max_depth"": 4, ""min_child_samples"": 20, ""n_estimators"": 180, ""num_leaves"": 15, ""reg_lambda"": 10.0, ""subsample"": 0.9}",0.24351851787613732,Selected by date-based inner validation.
+nfc,ZeroChange,2018,{},,No hyperparameters.
+nfc,PolicyLagFE_OLS,2018,{},,Country fixed effects with policy-rate-change lags.
+nfc,ECM_policy,2018,"{""fold_specific_ect"": true, ""long_run_beta"": 0.7610925863459743, ""reference_rate"": ""policy_rate""}",,Long-run ECT estimated only inside outer training fold.
+nfc,ECM_euribor,2018,"{""fold_specific_ect"": true, ""long_run_beta"": 0.6275358247001654, ""reference_rate"": ""euribor_3m""}",,Long-run ECT estimated only inside outer training fold.
+nfc,ElasticNet,2018,"{""alpha"": 0.001, ""l1_ratio"": 0.8}",0.22112486363344483,Selected by date-based inner validation.
+nfc,EBM,2018,"{""interactions"": 0, ""learning_rate"": 0.04, ""max_bins"": 128, ""max_leaves"": 2}",0.22678180222622768,Selected by date-based inner validation.
+nfc,XGBoost,2018,"{""colsample_bytree"": 0.9, ""learning_rate"": 0.03, ""max_depth"": 3, ""min_child_weight"": 2.0, ""n_estimators"": 180, ""reg_lambda"": 10.0, ""subsample"": 0.9}",0.22616341787515482,Selected by date-based inner validation.
+nfc,LightGBM,2018,"{""colsample_bytree"": 0.9, ""learning_rate"": 0.03, ""max_depth"": 4, ""min_child_samples"": 20, ""n_estimators"": 180, ""num_leaves"": 15, ""reg_lambda"": 10.0, ""subsample"": 0.9}",0.22491532093944092,Selected by date-based inner validation.
+nfc,ZeroChange,2019,{},,No hyperparameters.
+nfc,PolicyLagFE_OLS,2019,{},,Country fixed effects with policy-rate-change lags.
+nfc,ECM_policy,2019,"{""fold_specific_ect"": true, ""long_run_beta"": 0.7905290756319239, ""reference_rate"": ""policy_rate""}",,Long-run ECT estimated only inside outer training fold.
+nfc,ECM_euribor,2019,"{""fold_specific_ect"": true, ""long_run_beta"": 0.6512402681171963, ""reference_rate"": ""euribor_3m""}",,Long-run ECT estimated only inside outer training fold.
+nfc,ElasticNet,2019,"{""alpha"": 0.001, ""l1_ratio"": 0.2}",0.22120739941511966,Selected by date-based inner validation.
+nfc,EBM,2019,"{""interactions"": 0, ""learning_rate"": 0.04, ""max_bins"": 128, ""max_leaves"": 2}",0.22706572555086435,Selected by date-based inner validation.
+nfc,XGBoost,2019,"{""colsample_bytree"": 0.9, ""learning_rate"": 0.03, ""max_depth"": 3, ""min_child_weight"": 2.0, ""n_estimators"": 180, ""reg_lambda"": 10.0, ""subsample"": 0.9}",0.22845360189918038,Selected by date-based inner validation.
+nfc,LightGBM,2019,"{""colsample_bytree"": 0.9, ""learning_rate"": 0.03, ""max_depth"": 4, ""min_child_samples"": 20, ""n_estimators"": 180, ""num_leaves"": 15, ""reg_lambda"": 10.0, ""subsample"": 0.9}",0.22680385168863834,Selected by date-based inner validation.
+nfc,ZeroChange,2020,{},,No hyperparameters.
+nfc,PolicyLagFE_OLS,2020,{},,Country fixed effects with policy-rate-change lags.
+nfc,ECM_policy,2020,"{""fold_specific_ect"": true, ""long_run_beta"": 0.8149183992047906, ""reference_rate"": ""policy_rate""}",,Long-run ECT estimated only inside outer training fold.
+nfc,ECM_euribor,2020,"{""fold_specific_ect"": true, ""long_run_beta"": 0.6702247828918442, ""reference_rate"": ""euribor_3m""}",,Long-run ECT estimated only inside outer training fold.
+nfc,ElasticNet,2020,"{""alpha"": 0.001, ""l1_ratio"": 0.2}",0.21555423004577254,Selected by date-based inner validation.
+nfc,EBM,2020,"{""interactions"": 0, ""learning_rate"": 0.04, ""max_bins"": 128, ""max_leaves"": 2}",0.21673586234825262,Selected by date-based inner validation.
+nfc,XGBoost,2020,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.05, ""max_depth"": 4, ""min_child_weight"": 3.0, ""n_estimators"": 120, ""reg_lambda"": 1.0, ""subsample"": 0.8}",0.21797448587279192,Selected by date-based inner validation.
+nfc,LightGBM,2020,"{""colsample_bytree"": 0.9, ""learning_rate"": 0.03, ""max_depth"": 4, ""min_child_samples"": 20, ""n_estimators"": 180, ""num_leaves"": 15, ""reg_lambda"": 10.0, ""subsample"": 0.9}",0.2165205313299221,Selected by date-based inner validation.
+nfc,ZeroChange,2021,{},,No hyperparameters.
+nfc,PolicyLagFE_OLS,2021,{},,Country fixed effects with policy-rate-change lags.
+nfc,ECM_policy,2021,"{""fold_specific_ect"": true, ""long_run_beta"": 0.8400925272817157, ""reference_rate"": ""policy_rate""}",,Long-run ECT estimated only inside outer training fold.
+nfc,ECM_euribor,2021,"{""fold_specific_ect"": true, ""long_run_beta"": 0.6889901195440862, ""reference_rate"": ""euribor_3m""}",,Long-run ECT estimated only inside outer training fold.
+nfc,ElasticNet,2021,"{""alpha"": 0.001, ""l1_ratio"": 0.2}",0.22339718293466196,Selected by date-based inner validation.
+nfc,EBM,2021,"{""interactions"": 0, ""learning_rate"": 0.04, ""max_bins"": 128, ""max_leaves"": 2}",0.2230453377440383,Selected by date-based inner validation.
+nfc,XGBoost,2021,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.05, ""max_depth"": 4, ""min_child_weight"": 3.0, ""n_estimators"": 120, ""reg_lambda"": 1.0, ""subsample"": 0.8}",0.22247143670126956,Selected by date-based inner validation.
+nfc,LightGBM,2021,"{""colsample_bytree"": 0.9, ""learning_rate"": 0.03, ""max_depth"": 4, ""min_child_samples"": 20, ""n_estimators"": 180, ""num_leaves"": 15, ""reg_lambda"": 10.0, ""subsample"": 0.9}",0.2215850020765342,Selected by date-based inner validation.
+nfc,ZeroChange,2022,{},,No hyperparameters.
+nfc,PolicyLagFE_OLS,2022,{},,Country fixed effects with policy-rate-change lags.
+nfc,ECM_policy,2022,"{""fold_specific_ect"": true, ""long_run_beta"": 0.8627250022128539, ""reference_rate"": ""policy_rate""}",,Long-run ECT estimated only inside outer training fold.
+nfc,ECM_euribor,2022,"{""fold_specific_ect"": true, ""long_run_beta"": 0.7043302550236106, ""reference_rate"": ""euribor_3m""}",,Long-run ECT estimated only inside outer training fold.
+nfc,ElasticNet,2022,"{""alpha"": 0.001, ""l1_ratio"": 0.2}",0.21762019395065535,Selected by date-based inner validation.
+nfc,EBM,2022,"{""interactions"": 0, ""learning_rate"": 0.04, ""max_bins"": 128, ""max_leaves"": 2}",0.22064895062763354,Selected by date-based inner validation.
+nfc,XGBoost,2022,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.05, ""max_depth"": 4, ""min_child_weight"": 3.0, ""n_estimators"": 120, ""reg_lambda"": 1.0, ""subsample"": 0.8}",0.21491950756321596,Selected by date-based inner validation.
+nfc,LightGBM,2022,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.05, ""max_depth"": -1, ""min_child_samples"": 8, ""n_estimators"": 120, ""num_leaves"": 15, ""reg_lambda"": 1.0, ""subsample"": 0.8}",0.21487132538686193,Selected by date-based inner validation.
+nfc,ZeroChange,2023,{},,No hyperparameters.
+nfc,PolicyLagFE_OLS,2023,{},,Country fixed effects with policy-rate-change lags.
+nfc,ECM_policy,2023,"{""fold_specific_ect"": true, ""long_run_beta"": 0.8715794214337307, ""reference_rate"": ""policy_rate""}",,Long-run ECT estimated only inside outer training fold.
+nfc,ECM_euribor,2023,"{""fold_specific_ect"": true, ""long_run_beta"": 0.709323904124062, ""reference_rate"": ""euribor_3m""}",,Long-run ECT estimated only inside outer training fold.
+nfc,ElasticNet,2023,"{""alpha"": 0.001, ""l1_ratio"": 0.2}",0.25057751681829155,Selected by date-based inner validation.
+nfc,EBM,2023,"{""interactions"": 0, ""learning_rate"": 0.04, ""max_bins"": 128, ""max_leaves"": 2}",0.27572645876826835,Selected by date-based inner validation.
+nfc,XGBoost,2023,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.05, ""max_depth"": 4, ""min_child_weight"": 3.0, ""n_estimators"": 120, ""reg_lambda"": 1.0, ""subsample"": 0.8}",0.2981307427246926,Selected by date-based inner validation.
+nfc,LightGBM,2023,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.05, ""max_depth"": -1, ""min_child_samples"": 8, ""n_estimators"": 120, ""num_leaves"": 15, ""reg_lambda"": 1.0, ""subsample"": 0.8}",0.2882010118334814,Selected by date-based inner validation.
+nfc,ZeroChange,2024,{},,No hyperparameters.
+nfc,PolicyLagFE_OLS,2024,{},,Country fixed effects with policy-rate-change lags.
+nfc,ECM_policy,2024,"{""fold_specific_ect"": true, ""long_run_beta"": 0.8158667034097082, ""reference_rate"": ""policy_rate""}",,Long-run ECT estimated only inside outer training fold.
+nfc,ECM_euribor,2024,"{""fold_specific_ect"": true, ""long_run_beta"": 0.7040546084073889, ""reference_rate"": ""euribor_3m""}",,Long-run ECT estimated only inside outer training fold.
+nfc,ElasticNet,2024,"{""alpha"": 0.01, ""l1_ratio"": 0.2}",0.27948822072399476,Selected by date-based inner validation.
+nfc,EBM,2024,"{""interactions"": 0, ""learning_rate"": 0.04, ""max_bins"": 128, ""max_leaves"": 2}",0.30648208085240625,Selected by date-based inner validation.
+nfc,XGBoost,2024,"{""colsample_bytree"": 0.9, ""learning_rate"": 0.03, ""max_depth"": 3, ""min_child_weight"": 2.0, ""n_estimators"": 180, ""reg_lambda"": 10.0, ""subsample"": 0.9}",0.3227134116622254,Selected by date-based inner validation.
+nfc,LightGBM,2024,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.05, ""max_depth"": -1, ""min_child_samples"": 8, ""n_estimators"": 120, ""num_leaves"": 15, ""reg_lambda"": 1.0, ""subsample"": 0.8}",0.31452381474211916,Selected by date-based inner validation.
+nfc,ZeroChange,2025,{},,No hyperparameters.
+nfc,PolicyLagFE_OLS,2025,{},,Country fixed effects with policy-rate-change lags.
+nfc,ECM_policy,2025,"{""fold_specific_ect"": true, ""long_run_beta"": 0.7666431277989716, ""reference_rate"": ""policy_rate""}",,Long-run ECT estimated only inside outer training fold.
+nfc,ECM_euribor,2025,"{""fold_specific_ect"": true, ""long_run_beta"": 0.7028565035813328, ""reference_rate"": ""euribor_3m""}",,Long-run ECT estimated only inside outer training fold.
+nfc,ElasticNet,2025,"{""alpha"": 0.01, ""l1_ratio"": 0.8}",0.2881525890269966,Selected by date-based inner validation.
+nfc,EBM,2025,"{""interactions"": 0, ""learning_rate"": 0.04, ""max_bins"": 128, ""max_leaves"": 2}",0.31721467349044363,Selected by date-based inner validation.
+nfc,XGBoost,2025,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.05, ""max_depth"": 4, ""min_child_weight"": 3.0, ""n_estimators"": 120, ""reg_lambda"": 1.0, ""subsample"": 0.8}",0.3359327709524281,Selected by date-based inner validation.
+nfc,LightGBM,2025,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.05, ""max_depth"": -1, ""min_child_samples"": 8, ""n_estimators"": 120, ""num_leaves"": 15, ""reg_lambda"": 1.0, ""subsample"": 0.8}",0.3273818713678021,Selected by date-based inner validation.

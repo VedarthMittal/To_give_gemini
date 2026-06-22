@@ -1,0 +1,41 @@
+\begin{longtable}{lllllllrr}
+\caption{Variable dictionary for the final panel.} \label{tab:variable_dictionary} \\
+\toprule
+variable & description & role & source & frequency & unit & timing\_or\_transformation & missing\_rows & non\_missing\_rows \\
+\midrule
+\endfirsthead
+\caption[]{Variable dictionary for the final panel.} \\
+\toprule
+variable & description & role & source & frequency & unit & timing\_or\_transformation & missing\_rows & non\_missing\_rows \\
+\midrule
+\endhead
+\midrule
+\multicolumn{9}{r}{Continued on next page} \\
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+country & Euro area country code & Panel identifier & Constructed panel spine & Monthly panel & ISO-style country code & Fixed country identifier & 0 & 5244 \\
+date & Monthly observation date & Time identifier & Constructed panel spine & Monthly & Month start & Monthly spine from 2003-01 to 2025-12 & 0 & 5244 \\
+lending\_rate\_nfc & Lending rate to non-financial corporations & NFC rate level & ECB SDW MFI interest-rate statistics & Monthly & Percentage points & Monthly country series & 480 & 4764 \\
+dlending\_rate\_nfc & Monthly change in NFC lending rate & Main target & Constructed from ECB SDW lending\_rate\_nfc & Monthly & Percentage-point monthly change & First difference within country & 499 & 4745 \\
+lending\_rate\_hh & Cost of borrowing for households for house purchase & House-purchase lending-rate level & ECB SDW MFI interest-rate statistics & Monthly & Percentage points & Monthly country series & 480 & 4764 \\
+dlending\_rate\_hh & Monthly change in the house-purchase lending rate & Secondary target & Constructed from ECB SDW lending\_rate\_hh & Monthly & Percentage-point monthly change & First difference within country & 499 & 4745 \\
+policy\_rate & ECB policy-rate level & Policy stance & ECB policy-rate series & Daily converted to monthly & Percentage points & Start-of-month effective-rate convention & 0 & 5244 \\
+dpolicy\_rate & Monthly change in ECB policy rate & Policy-change signal & Constructed from ECB policy\_rate & Monthly & Percentage-point monthly change & Computed once at ECB-month level before country merge & 0 & 5244 \\
+is\_action\_window & Policy-change month plus following three months & Evaluation and reporting flag & Constructed from dpolicy\_rate & Monthly & 0/1 indicator & Four-month rolling indicator over policy-change months & 0 & 5244 \\
+is\_zlb\_era & June 2014 through June 2022 regime indicator & Regime control & Constructed from date & Monthly & 0/1 indicator & Known calendar regime flag & 0 & 5244 \\
+hicp\_yoy & Year-on-year HICP inflation & Macroeconomic control & Eurostat / ECB-linked HICP series & Monthly & Percent year-on-year & Lagged in the modeling feature set & 228 & 5016 \\
+unemployment & Unemployment rate & Macroeconomic control & Eurostat unemployment & Monthly & Percent & Lagged in the modeling feature set & 0 & 5244 \\
+gdp\_growth & Real GDP growth aligned with publication timing & Macroeconomic control & Eurostat quarterly GDP & Quarterly aligned to monthly panel & Percent growth & Publication-lag aligned in preprocessing & 0 & 5244 \\
+log\_loan\_to\_gdp & Log-transformed loan-to-GDP proxy & Credit-depth control & ECB loan stock and Eurostat nominal GDP & Monthly / quarterly aligned & log(1 + loan-to-GDP percent) & Lagged in the modeling feature set & 275 & 4969 \\
+hhi & Banking-sector concentration & Banking-structure control & ECB structural financial indicators & Annual aligned to monthly panel & Herfindahl-Hirschman Index & Annual value lagged and forward-filled when available & 612 & 4632 \\
+hhi\_imputed & HHI forward-fill indicator & Data-quality indicator & Constructed from HHI alignment & Monthly & Boolean & Marks forward-filled HHI rows & 0 & 5244 \\
+npl\_ratio & Non-performing loans ratio & Banking balance-sheet control & World Bank & Annual aligned to monthly panel & Percent & Lagged annual value; forward-filled when recent annual data are unavailable & 1380 & 3864 \\
+npl\_stale & NPL carried-forward indicator & Data-quality/staleness indicator & Constructed from World Bank NPL alignment & Monthly & Boolean & Marks rows where expected lagged annual NPL value is unavailable and carried forward & 0 & 5244 \\
+capital\_ratio & Bank capital-to-assets ratio & Banking balance-sheet control & World Bank & Annual aligned to monthly panel & Percent & Lagged annual value; forward-filled when recent annual data are unavailable & 1308 & 3936 \\
+capital\_stale & Capital ratio carried-forward indicator & Data-quality/staleness indicator & Constructed from World Bank capital-ratio alignment & Monthly & Boolean & Marks rows where expected lagged annual capital value is unavailable and carried forward & 0 & 5244 \\
+sovereign\_spread & Country sovereign yield spread relative to Germany & Sovereign-risk control & ECB sovereign bond yields & Monthly & Percentage points & Lagged in the modeling feature set & 210 & 5034 \\
+euribor\_3m & Three-month Euribor & Market funding-rate control & ECB / Euribor series & Monthly & Percentage points & Lagged in the modeling feature set & 0 & 5244 \\
+euribor\_vol & Three-month rolling Euribor volatility & Money-market volatility control & Constructed from euribor\_3m & Monthly & Rolling standard deviation & Three-month rolling window; lagged in modeling & 38 & 5206 \\
+\end{longtable}

@@ -1,0 +1,484 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/2d7lgl",
+    "id": "2d7lgl",
+    "slide": 1,
+    "layoutId": "0797b449-75f7-42cb-951f-b2e013ba2ac7",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "9190a550-e8dc-4c93-9021-03c65002d86e",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "Aptos",
+      "Aptos Display"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "0797b449-75f7-42cb-951f-b2e013ba2ac7",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "9190a550-e8dc-4c93-9021-03c65002d86e",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "9190a550-e8dc-4c93-9021-03c65002d86e",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kzupwb2h",
+      "id": "1",
+      "bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "#FBFCFE",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/re1w7mp0",
+      "id": "2",
+      "bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "#1E293B",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2t83itgf",
+      "id": "3",
+      "bbox": [
+        64,
+        72,
+        6,
+        82
+      ],
+      "geometry": "rect",
+      "fillColor": "#275EFE",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9w3m94fu",
+      "id": "4",
+      "bbox": [
+        88,
+        76,
+        720,
+        20
+      ],
+      "geometry": "rect",
+      "text": "MSc Thesis | Supervision Meeting 3 | 21 May 2026",
+      "textPreview": "MSc Thesis | Supervision Meeting 3 | 21 May 2026",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "fontSize": 12,
+        "typeface": "Aptos",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "MSc Thesis | Supervision Meeting 3 | 21 May 2026"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "MSc Thesis | Supervision Meeting 3 | 21 May 2026",
+          "runs": [
+            {
+              "index": 1,
+              "text": "MSc Thesis | Supervision Meeting 3 | 21 May 2026",
+              "fontSize": 12,
+              "typeface": "Aptos",
+              "color": "#C9D4E5",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kb6xkf6d",
+      "id": "5",
+      "bbox": [
+        64,
+        190,
+        760,
+        150
+      ],
+      "geometry": "rect",
+      "text": "Modeling Pipeline\nand Results",
+      "textPreview": "Modeling Pipeline | and Results",
+      "resolvedFontSize": 54,
+      "resolvedTextStyle": {
+        "fontSize": 54,
+        "typeface": "Aptos Display",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Modeling Pipeline"
+          },
+          {
+            "index": 2,
+            "text": "and Results"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Modeling Pipeline",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Modeling Pipeline",
+              "fontSize": 54,
+              "typeface": "Aptos Display",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "and Results",
+          "runs": [
+            {
+              "index": 1,
+              "text": "and Results",
+              "fontSize": 54,
+              "typeface": "Aptos Display",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/rqd4vmtw",
+      "id": "6",
+      "bbox": [
+        68,
+        358,
+        700,
+        28
+      ],
+      "geometry": "rect",
+      "text": "Nonlinear Interest Rate Pass-Through in the Euro Area",
+      "textPreview": "Nonlinear Interest Rate Pass-Through in the Euro Area",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "fontSize": 20,
+        "typeface": "Aptos",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Nonlinear Interest Rate Pass-Through in the Euro Area"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Nonlinear Interest Rate Pass-Through in the Euro Area",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Nonlinear Interest Rate Pass-Through in the Euro Area",
+              "fontSize": 20,
+              "typeface": "Aptos",
+              "color": "#D8E2EF"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/25kb6xkf",
+      "id": "7",
+      "bbox": [
+        826,
+        196,
+        326,
+        218
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(255, 255, 255, 0.07059)",
+      "lineColor": "#5B6C84",
+      "lineWidth": 1
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/94fu18jq",
+      "id": "8",
+      "bbox": [
+        856,
+        226,
+        250,
+        20
+      ],
+      "geometry": "rect",
+      "text": "Meeting objective",
+      "textPreview": "Meeting objective",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "fontSize": 12,
+        "typeface": "Aptos",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Meeting objective"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Meeting objective",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Meeting objective",
+              "fontSize": 12,
+              "typeface": "Aptos",
+              "color": "#AFC4E2",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kjm1cfa9",
+      "id": "9",
+      "bbox": [
+        856,
+        258,
+        250,
+        116
+      ],
+      "geometry": "rect",
+      "text": "Show the corrected predictive framing, the final model suite, and the first results clearly enough to decide the next robustness and writing priorities.",
+      "textPreview": "Show the corrected predictive framing, the final model suite, and the first results clearly enough to decide the next robustness and writ...",
+      "resolvedFontSize": 17,
+      "resolvedTextStyle": {
+        "fontSize": 17,
+        "typeface": "Aptos",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 5,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Show the corrected predictive"
+          },
+          {
+            "index": 2,
+            "text": "framing, the final model suite, and"
+          },
+          {
+            "index": 3,
+            "text": "the first results clearly enough to"
+          },
+          {
+            "index": 4,
+            "text": "decide the next robustness and"
+          },
+          {
+            "index": 5,
+            "text": "writing priorities."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Show the corrected predictive framing, the final model suite, and the first results clearly enough to decide the next robustness and writing priorities.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Show the corrected predictive framing, the final model suite, and the first results clearly enough to decide the next robustness and writing priorities.",
+              "fontSize": 17,
+              "typeface": "Aptos",
+              "color": "#FFFFFF"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/mlkjm1cf",
+      "id": "10",
+      "bbox": [
+        64,
+        610,
+        540,
+        42
+      ],
+      "geometry": "rect",
+      "text": "Vedarth Mittal | 14167339\nSupervisor: Prof. Dr. S.I. Birbil",
+      "textPreview": "Vedarth Mittal | 14167339 | Supervisor: Prof. Dr. S.I. Birbil",
+      "resolvedFontSize": 13,
+      "resolvedTextStyle": {
+        "fontSize": 13,
+        "typeface": "Aptos",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Vedarth Mittal | 14167339"
+          },
+          {
+            "index": 2,
+            "text": "Supervisor: Prof. Dr. S.I. Birbil"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Vedarth Mittal | 14167339",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Vedarth Mittal | 14167339",
+              "fontSize": 13,
+              "typeface": "Aptos",
+              "color": "#C9D4E5"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "Supervisor: Prof. Dr. S.I. Birbil",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Supervisor: Prof. Dr. S.I. Birbil",
+              "fontSize": 13,
+              "typeface": "Aptos",
+              "color": "#C9D4E5"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}

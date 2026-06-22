@@ -1,0 +1,21 @@
+target,scope,model,comparison_step,rmse,rmse_change_vs_original_scalar,rmse_change_vs_previous_step
+nfc,action_window,OriginalScalarElasticNet,Original scalar ElasticNet with own-target interactions,0.26701824519687267,0.0,
+nfc,action_window,OwnTargetBaseElasticNet,Remove pre-specified interactions,0.26280927861921394,-0.004208966577658735,-0.004208966577658735
+nfc,action_window,SharedCrossTargetBaseElasticNet,Add cross-target lagged histories to scalar model,0.26025300182804617,-0.006765243368826501,-0.0025562767911677664
+nfc,action_window,MultiTaskElasticNet,Replace separate scalar fits with genuine joint estimation,0.2593233524451671,-0.007694892751705595,-0.0009296493828790942
+nfc,action_window,ScaledTargetMultiTaskElasticNet,Scale both targets inside each training fold,0.25957583900629794,-0.007442406190574735,0.0002524865611308602
+nfc,all_months,OriginalScalarElasticNet,Original scalar ElasticNet with own-target interactions,0.23800674311163905,0.0,
+nfc,all_months,OwnTargetBaseElasticNet,Remove pre-specified interactions,0.23676649537125546,-0.0012402477403835876,-0.0012402477403835876
+nfc,all_months,SharedCrossTargetBaseElasticNet,Add cross-target lagged histories to scalar model,0.23527891045357482,-0.0027278326580642276,-0.00148758491768064
+nfc,all_months,MultiTaskElasticNet,Replace separate scalar fits with genuine joint estimation,0.23467200331469837,-0.0033347397969406833,-0.0006069071388764558
+nfc,all_months,ScaledTargetMultiTaskElasticNet,Scale both targets inside each training fold,0.23477132871123363,-0.003235414400405423,9.932539653526029e-05
+hh,action_window,OriginalScalarElasticNet,Original scalar ElasticNet with own-target interactions,0.13571598207213134,0.0,
+hh,action_window,OwnTargetBaseElasticNet,Remove pre-specified interactions,0.13584345892362215,0.00012747685149080978,0.00012747685149080978
+hh,action_window,SharedCrossTargetBaseElasticNet,Add cross-target lagged histories to scalar model,0.1356397434355396,-7.623863659173002e-05,-0.0002037154880825398
+hh,action_window,MultiTaskElasticNet,Replace separate scalar fits with genuine joint estimation,0.11910628741810897,-0.016609694654022372,-0.016533456017430642
+hh,action_window,ScaledTargetMultiTaskElasticNet,Scale both targets inside each training fold,0.11768093231359143,-0.01803504975853991,-0.0014253551045175367
+hh,all_months,OriginalScalarElasticNet,Original scalar ElasticNet with own-target interactions,0.10448478234171878,0.0,
+hh,all_months,OwnTargetBaseElasticNet,Remove pre-specified interactions,0.10453986753160445,5.5085189885673014e-05,5.5085189885673014e-05
+hh,all_months,SharedCrossTargetBaseElasticNet,Add cross-target lagged histories to scalar model,0.10445640364169122,-2.8378700027559267e-05,-8.346388991323228e-05
+hh,all_months,MultiTaskElasticNet,Replace separate scalar fits with genuine joint estimation,0.09711406172697334,-0.007370720614745432,-0.007342341914717873
+hh,all_months,ScaledTargetMultiTaskElasticNet,Scale both targets inside each training fold,0.09645838943389809,-0.008026392907820687,-0.0006556722930752545

@@ -1,0 +1,19 @@
+\begin{table}
+\caption{Feature groups planned for the modeling pipeline.}
+\label{tab:feature_groups}
+\begin{tabular}{llll}
+\toprule
+feature\_group & variables & construction\_or\_timing & modeling\_role \\
+\midrule
+Policy dynamics & dpolicy\_rate, dpolicy\_rate\_lag1, dpolicy\_rate\_lag2, dpolicy\_rate\_lag3 & Current and delayed policy-rate changes. & Predictor block \\
+Rate levels and inertia & policy\_rate\_lag1, target-specific lending-rate lag, target-specific change lag & Prior levels and recent target movement. & Predictor block \\
+Market funding conditions & euribor\_3m\_lag1, euribor\_vol\_lag1 & Lagged money-market level and short-run volatility. & Predictor block \\
+Macroeconomic controls & hicp\_yoy\_lag1, unemployment\_lag1, gdp\_growth & Lagged inflation and unemployment plus publication-lag-aligned GDP growth. & Predictor block \\
+Credit depth and banking structure & log\_loan\_to\_gdp\_lag1, hhi, hhi\_imputed & Credit-depth proxy, annual banking concentration, and its quality flag. & Predictor block \\
+Bank balance-sheet conditions & npl\_ratio, npl\_stale, capital\_ratio, capital\_stale & Annual balance-sheet variables and staleness indicators. & Predictor block \\
+Sovereign risk & sovereign\_spread\_lag1 & Lagged spread relative to Germany. & Predictor block \\
+Regime and country controls & is\_zlb\_era, country indicators or fixed effects & Known calendar regime and country heterogeneity controls. & Predictor/control block \\
+Evaluation flag & is\_action\_window & Used for sample reporting and scoring, not as a main predictive shortcut. & Evaluation only \\
+\bottomrule
+\end{tabular}
+\end{table}

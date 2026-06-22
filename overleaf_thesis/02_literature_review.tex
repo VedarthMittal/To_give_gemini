@@ -1,0 +1,62 @@
+\chapter{Literature Review}
+\label{chap:LR}
+
+\section{Interest-Rate Pass-Through as a Prediction Target}
+\label{sec:pass_through_target}
+
+Interest-rate pass-through is the transmission of changes in a central bank's policy rate to the interest rates that banks charge on loans \citep{ecb_transmission,deBondt2002}. This transmission is indirect, as a change in the policy rate first moves the short-term market rates at which banks fund themselves, and banks then reset the rates on their loans \citep{deBondt2002}. In the euro area the process runs mainly through banks, because firms and households borrow far more from banks than from capital markets. The bank lending rate is therefore the main price through which monetary policy reaches the real economy \citep{ecb_transmission}.
+
+For this thesis, the object of interest is not the policy rate but the monthly change in bank lending rates. This change is what the models predict, using only information available before the month begins. The predictors comprise policy-rate, macroeconomic, banking-sector, and country-level variables. The primary target is the change in the rate on loans to non-financial corporations. The change in the rate on household loans for house purchase serves as a secondary comparison.
+
+Pass-through has been studied for decades, and two findings stand out. First, it is incomplete in the months right after a policy change and becomes more complete only over time \citep{deBondt2002}. Second, its speed and size differ widely across euro-area countries \citep{kok2006}. A subsequent survey of euro-area retail pass-through confirms that both patterns persist across various studies and loan types \citep{andries2016}. The same unevenness appears in the tightening cycle that began in 2022. A recent study of thirty European countries again finds wide cross-country variation in the pass-through to bank lending rates, with rates on loans to firms adjusting more fully \citep{beyer2024}.
+
+These findings have a direct implication for prediction. Because the adjustment is spread over several months and differs by country, the current policy-rate change is not enough on its own to predict the current lending-rate change. A robust model must therefore integrate recent policy dynamics and country-specific conditions.
+
+\section{Sources of Cross-Country Heterogeneity}
+\label{sec:heterogeneity}
+
+Building on the preceding analysis, capturing country-specific conditions is essential for robust predictive modeling. The literature identifies three primary structural determinants of cross-country pass-through heterogeneity: the health of a country's banks, the risk attached to its government, and the level of competition in its banking market.
+
+The first is the strength of bank balance sheets. Banks that hold little capital, that carry many non-performing loans, or that rely on unstable funding tend to pass policy-rate changes through less fully \citep{altavilla2020}. Evidence from the years after the euro-area crisis links the same lending-rate differences to bank capital, asset quality, and funding access \citep{holton2018}. These findings support measuring balance-sheet health at the country level, through indicators such as non-performing loan and capital ratios.
+
+The second is sovereign risk, meaning the risk attached to a country's government debt. Euro-area banks hold large amounts of their own government's bonds, so when that government's borrowing costs rise, domestic banks weaken with it. The strain then reaches the rates banks charge on loans. This link between banks and their sovereign is part of why monetary policy reaches firms unevenly across the area \citep{altavilla2020,holton2018}. The sovereign spread, the gap between a country's government bond yield and Germany's, is a natural measure of this risk.
+
+The third is competition. Where a banking market is concentrated, banks can hold their lending rates above market rates for longer, which slows pass-through. Where competition is stronger, changes in market rates feed into lending rates more quickly and more fully \citep{vanleuvensteijn2013}. Both structural and cyclical features of a banking market shape the speed of this adjustment \citep{leroy2016}. Banking concentration, often measured by the Herfindahl-Hirschman Index, captures this dimension.
+
+Together these conditions explain why one policy signal produces different lending-rate changes across the area. A rate cut reaches a strong and competitive banking system differently from a weak and concentrated one. These differences are persistent, but they are not the only reason pass-through varies. It also changes over time, as the monetary environment itself changes.
+
+\section{Regime Dependence and Nonlinear Adjustment}
+\label{sec:regimes}
+
+This time variation is itself a challenge for prediction. A relationship estimated in one environment can break down when conditions change \citep{giacomini2009}, so a model that fits one period may predict poorly in another. The sample studied here spans two very different monetary environments, and a model must hold up across both, not only within one.
+
+The first is the era of very low and then negative policy rates, often called the zero lower bound \citep{ecb_policy_rates}. This is the level near zero below which the policy rate is hard to push. Banks are reluctant to charge depositors a negative rate, because depositors can hold cash instead. This puts a floor under deposit rates and changes how banks respond to further cuts. Banks that rely heavily on deposit funding behave differently under negative rates from those that do not \citep{heider2019}.
+
+The second is the rapid tightening that began in 2022. After several years of policy rates near zero, the ECB raised rates quickly to counter high inflation \citep{ecb_policy_rates}. A model that learned how lending rates behave under low and stable policy rates must then predict their behaviour when those rates rise sharply.
+
+Pass-through can also be asymmetric. Banks often raise lending rates more quickly than they lower them, so a rate rise and a rate cut of equal size do not feed through in the same way \citep{belke2013}. Together, regime shifts and this asymmetry suggest that a single fixed linear rule may be too rigid for the whole sample, and that more flexible models are worth testing.
+
+\section{Econometric Benchmarks}
+\label{sec:econometric}
+
+Those flexible models must be tested against a benchmark, and in pass-through research the standard one is the error-correction model \citep{deBondt2002,kok2006}. The model describes how a lending rate adjusts to the rate it tracks. Over the long run the two move together, and when the lending rate drifts from that level, it closes the gap only gradually.
+
+Using the error-correction model as the benchmark sets machine learning against the approach long established in euro-area pass-through research. A simpler benchmark, linking the lending-rate change directly to recent policy-rate changes, is included alongside it.
+
+A standing question in this literature is which rate the model should track. Many studies use a market rate, such as the three-month Euribor, since banks fund themselves at market rates rather than at the policy rate \citep{deBondt2002,illes2019}. The thesis keeps the ECB policy rate central to its question, but also estimates the error-correction benchmark against Euribor.
+
+\section{Machine Learning for Prediction}
+\label{sec:ml}
+
+The machine-learning models in this comparison are built for prediction. Unlike an econometric model, which is estimated to explain a relationship, a machine-learning model is trained to forecast and is evaluated on data it was not trained on \citep{mullainathan2017,athey2019}.
+
+Machine-learning models have improved macroeconomic forecasting. They produce better inflation forecasts when many predictors are available \citep{medeiros2021}. Central banks now use them for real-time inflation assessment \citep{lenza2023}. When they outperform standard models, the advantage comes mainly from capturing nonlinear patterns \citep{gouletcoulombe2022}.
+
+The second research question asks which variables matter most to the models' predictions, and answering it requires methods that make the models interpretable. SHAP decomposes an individual prediction into the contribution of each feature \citep{lundberg2017}. An explainable boosting machine goes further, fitting a model whose feature functions can be read directly, so it is interpretable by construction \citep{nori2019}.
+
+\section{Research Gap}
+\label{sec:gap}
+
+This thesis bridges two distinct bodies of literature. The first is the pass-through literature, which uses econometric models to study how bank lending rates adjust to policy and market rates \citep{kok2006,altavilla2020,holton2018}. Its aim is to measure and explain that adjustment, how large it is and what drives the differences across countries, rather than to predict next month's change and test the prediction against later data. The second is the machine-learning literature,which prioritizes predictive performance and has significantly enhanced macroeconomic forecasting, particularly for inflation \citep{medeiros2021,gouletcoulombe2022}. However, these methods are rarely applied to euro-area bank lending rates.
+
+Neither field establishes how well a model can predict euro-area lending-rate changes. Pass-through models lack predictive evaluation, while machine-learning techniques remain underutilized in this context. This thesis addresses that gap by placing econometric and machine-learning models side by side and predicting the monthly lending-rate change for each country. 

@@ -1,0 +1,122 @@
+This chapter presents the dataset constructed to predict monthly changes in euro-area bank lending rates. The dataset covers 19 countries from January 2003 to December 2025. Each observation combines a country's lending rates in a given month with the monetary-policy, macroeconomic, banking-sector, and sovereign-risk information for that month. Throughout its construction, the dataset is limited to information that would have been available when a prediction is made. The chapter first sets out the sources and structure, then defines what the models predict and the variables used to predict it, explains how series reported at different frequencies are aligned, documents what is missing, and ends with the sample used for evaluation.
+
+\section{Data Sources and Panel Structure}
+\label{sec:data_sources}
+
+The dataset has a panel structure, with one entry for each country in each month. Across 19 countries and 276 months, it contains 5,244 country-month observations. An entry is kept even when a particular value is missing, so that missing data is recorded rather than removed.
+
+The sample contains 19 euro-area countries. Croatia is excluded because it adopted the euro only in 2023, so only three years of its data fall within the sample, which is insufficient for the analysis.
+
+The dataset combines data from the European Central Bank, Eurostat, and the World Bank. The lending rates that the models predict come from the ECB statistics on bank interest rates \citep{ecb_mir_methodology}. Beyond the lending rates, the ECB supplies the policy rate \citep{ecb_policy_rates}. Its Data Portal additionally provides the three-month Euribor, sovereign bond yields, bank loans to firms, and a measure of banking concentration \citep{ecb_sdw}. Eurostat provides inflation, unemployment, and gross domestic product \citep{eurostat_database}. The World Bank provides the annual non-performing-loan and bank capital-to-assets ratios \citep{worldbank_gfdd}.
+
+Not all countries enter the sample in 2003. Thirteen are present from January 2003, and the remaining six enter later, when they joined the euro. The last to enter is Lithuania, in 2015. Figure~\ref{fig:country_coverage} shows when each country's series begins. The corporate and household lending rates begin in the same month for every country, so one figure represents both. These early gaps fall before the period used to evaluate the models, so they do not affect the evaluation.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/data_chapter/country_coverage_heatmap.pdf}
+\caption{Availability of the lending-rate series by country, ordered by first observation. Dark cells mark months in which both the corporation and house-purchase rates are observed; light cells mark the months before a country's series begins.}
+\label{fig:country_coverage}
+\end{figure}
+
+\section{Prediction Targets}
+\label{sec:predictors}
+
+The dataset contains two bank lending rates for each country. The first is the rate on new loans to firms, formally non-financial corporations (NFC), and the second is the rate on new loans to households for purchasing a home. Both of these are interest rates. The firm rate is the primary target of the thesis, and the household rate serves as a secondary comparison. Although every country faces the same ECB policy rate, these two rates differ widely across countries and move differently over time. Figure~\ref{fig:dispersion} shows this variation, with the policy rate for reference.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/data_chapter/lending_rate_dispersion_over_time.pdf}
+\caption{Median and middle 50\% of country lending rates over time, for non-financial corporations and for house purchase, with the ECB policy rate for reference.}
+\label{fig:dispersion}
+\end{figure}
+
+The models do not predict the level of a rate, such as 3\%, but its monthly change, such as a rise of 0.13 percentage points. The level moves slowly, because next month's rate is usually close to this month's, so predicting it is easy but of little interest. The monthly change is what reflects pass-through, the adjustment of lending rates after the policy rate moves, and it is the harder and more useful quantity to predict. For country \(i\) in month \(t\), the change in the firm rate is this month's rate minus the previous month's,
+\begin{equation}
+\Delta r^{\text{NFC}}_{i,t} = r^{\text{NFC}}_{i,t} - r^{\text{NFC}}_{i,t-1},
+\end{equation}
+and the household change is defined in the same way. The change is measured in percentage points. In the Netherlands, for example, the firm rate rose from 2.95\% in December 2022 to 3.08\% in January 2023, a change of 0.13 percentage points.
+
+Table~\ref{tab:target_scale} shows how large these monthly changes typically are. Its 4,745 observations are fewer than the full 5,244 because some early months are unobserved and each country's first month has no change to measure, as Section~\ref{sec:limitations} sets out. On average the change is close to zero, because over the years the rises and falls cancel out. In a typical month, however, the firm rate moves by about 0.25 percentage points, and the household rate by about 0.12. This typical size is the standard deviation reported in the table, and it shows that firm rates move roughly twice as much from month to month as household rates. In a few unusual months the change was far larger. The biggest single move for firms was a fall of almost two percentage points, which appears as the minimum in the table. These figures set the scale of what the models predict, which is needed later to judge how accurate the predictions are.
+
+\begin{table}[H]
+\centering
+\small
+\caption{Scale of the Monthly Lending-Rate Changes (percentage points)}
+\label{tab:target_scale}
+\begin{tabular}{L{0.36\textwidth}rrrrr}
+\toprule
+\textbf{Target} & \textbf{N} & \textbf{Mean} & \textbf{Std. dev.} & \textbf{Min.} & \textbf{Max.} \\
+\midrule
+Non-financial corporations & 4,745 & $-0.003$ & 0.248 & $-1.960$ & 1.250 \\
+Households (house purchase) & 4,745 & $-0.005$ & 0.118 & $-0.900$ & 0.690 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Predictor Variables}
+\label{sec:variables}
+
+The models predict each lending-rate change from a set of predictor variables. These describe the monetary-policy environment, the wider economy, the banking sector, and sovereign risk. Each group is motivated by the pass-through literature reviewed in Chapter~\ref{chap:LR}, which links these conditions to how fully and quickly lending rates follow the policy rate.
+
+The first group describes monetary policy and the money market. The central variable is the ECB policy rate, to which lending rates adjust \citep{deBondt2002}. Banks fund themselves at market rates rather than at the policy rate directly, so the dataset also includes the three-month Euribor and a measure of its recent volatility \citep{illes2019}. An indicator marks the period of negative policy rates, from June 2014 to June 2022, because banks respond differently to rate changes when rates fall below zero \citep{heider2019}.
+
+The second group describes the wider economy. It contains inflation, measured as the year-on-year change in consumer prices (the HICP), together with the unemployment rate and economic growth. These conditions shape the environment in which banks set their rates. The group also includes credit depth, measured by bank loans to firms as a share of GDP (the loan-to-GDP ratio), which reflects how far a country relies on bank credit.
+
+The third group describes the banking sector. The literature links features of a country's banking system to how its lending rates respond to policy. Banking concentration, measured by the Herfindahl-Hirschman Index (HHI), captures competition, because rates adjust more slowly where a few banks dominate the market \citep{vanleuvensteijn2013}. The non-performing-loan ratio (NPL) and the bank capital-to-assets ratio capture asset quality and capitalisation, because banks with weaker balance sheets tend to pass policy changes through less fully \citep{altavilla2020}.
+
+The final group is sovereign risk, measured by the spread between a country's government bond yield and Germany's. Euro-area banks hold large amounts of their own government's debt, so when that debt becomes riskier the strain reaches the rates that banks charge on loans \citep{holton2018}.
+
+Together these variables give each model the policy signal alongside the country conditions that the literature associates with uneven pass-through. The next section explains how these differently-timed series are placed on a single monthly timeline.
+
+\section{Constructing the Monthly Dataset}
+\label{sec:alignment}
+
+Although the final dataset is structured at a monthly frequency, its underlying sources arrive at daily, monthly, quarterly, and annual granularities. To bring these different frequencies onto a single monthly timeline, each series follows a simple rule: a variable value is mapped to a given month only if it was publicly available by the start of that month. This constraint ensures that no prediction draws on future information.
+
+Alignment is straightforward for variables that already arrive at a monthly frequency, such as lending rates, the three-month Euribor, inflation, unemployment, and sovereign yields. Each is initially mapped to its reported month. However, because a model cannot use data that is still being finalized during the target month, these predictors are lagged before entering the models, as Chapter~\ref{chap:mod} sets out.
+
+The ECB policy rate requires careful handling because adjustments occur on specific meeting dates rather than calendar month boundaries \citep{ecb_policy_rates}. To place it monthly, each month records the policy rate standing on its first calendar day. Consequently, monthly changes are calculated as the difference between the first-day value of the current month and that of the preceding month. For example, if the ECB raises rates on 20 July, this higher rate is reflected in the dataset on 1 August rather than 1 July. This approach ensures that rate changes are never anticipated by the model before they officially take effect in the market.
+
+Gross domestic product, which feeds both economic growth and the loan-to-GDP ratio, is published quarterly and only becomes available roughly one month after a quarter closes \citep{eurostat_gdp_timing}. Accordingly, each month is assigned the most recent quarter that would already have been released by that point. For example, a January observation draws on the previous year's third quarter, because the fourth quarter has not yet been published at the start of January.
+
+The banking variables are reported only annually, which requires the longest lag. These comprise the HHI, the NPL ratio, and the capital ratio. For any month in a given year, the value used is the one reported for the previous calendar year; every month of 2020, for example, draws on the 2019 figure. This one-year mapping is applied uniformly across the panel, and Section~\ref{sec:limitations} discusses its timing alongside the gaps in these series.
+
+Finally, Euribor volatility and credit depth require specific transformations during construction. Euribor volatility is computed as the standard deviation of the Euribor over the three most recent months, providing a measure of recent money-market uncertainty. Credit depth is the loan-to-GDP ratio, stored in logarithmic form because the raw ratio is extremely right-skewed. Luxembourg illustrates this: its ratio reaches roughly 730\% of GDP, far beyond any other country. Taking the logarithm prevents this single extreme value from dominating the variable while keeping Luxembourg in the sample.
+
+\section{Data Limitations}
+\label{sec:limitations}
+
+The dataset is assembled from real-world sources, and these inevitably carry gaps and irregularities. Rather than concealing them, this section documents each limitation and the way it is handled.
+
+The most substantial gaps lie in the annual banking variables from the World Bank. The NPL and capital ratios are the least complete variables, each missing in roughly one country-month out of four, and these gaps are handled in two ways. For most countries the series stops a year or two before the sample ends, so the last available value is carried forward and flagged as out of date; this carry-forward applies to 324 country-months for each ratio, mostly in the final years. Germany is the opposite case: its two ratios exist only for recent years, covering 36 of its 276 months, so its early gaps have no earlier value to carry forward and are left unobserved. The HHI is like Germany, since its own missing values lie at the start of the sample and are likewise left as missing.
+
+Other gaps come directly from the sources. Estonia's sovereign spread begins only in 2020, because the source records no Estonian government bond yield before then, and without that yield the spread cannot be formed. The countries that adopted the euro later also have shorter lending-rate histories, as the coverage in Section~\ref{sec:data_sources} showed. Figure~\ref{fig:missingness} reports the share of missing observations for each variable.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/data_chapter/missingness_bar_chart.pdf}
+\caption{Missing share of each variable across the 5,244 country-month observations.}
+\label{fig:missingness}
+\end{figure}
+
+A further limitation comes from reporting frequency. Because the banking variables are observed only once a year, they stay constant within each year and enter as annual steps rather than smooth monthly movements. The one-year mapping used in Section~\ref{sec:alignment} is also a simplification, since these figures are only finalised during the following year, so it does not capture the exact month each value became available; its effect is limited because these structural variables change slowly.
+
+A small number of genuine but extreme values are kept unchanged. The clearest are two monthly NFC rate changes: a fall of 1.96 percentage points in Malta in September 2023 and of 1.31 points in Ireland in September 2024. Both are far larger than a typical monthly change of about 0.25 points, yet both appear exactly as published in the ECB source, so they are kept rather than smoothed or removed \citep{ecb_mir_methodology}. Ireland's GDP growth is a similar case, reaching 28.2\% in early 2015, an unusually high value that also matches the Eurostat source \citep{eurostat_database}.
+
+Two principles govern how these gaps are handled. The first concerns the targets: a missing lending rate is never imputed, so each target is left unobserved where no rate exists, in 499 country-months for each of the two series. These reflect the late country starts and each country's first month, which has no earlier month to compute a change from. The second concerns the predictors: missing values are left in place and handled within each training fold, as Chapter~\ref{chap:mod} describes. In both cases the full country-month panel is kept rather than trimmed, which is what keeps every gap visible.
+
+\section{Evaluation Sample and Action Windows}
+\label{sec:evaluation}
+
+The models are evaluated out of sample, on the years 2013 to 2025, after being trained only on earlier data; Chapter~\ref{chap:mod} sets out this expanding-window design in full. These thirteen years contain 2,964 country-month observations, one for every country in every month. A prediction can be scored only where the actual change is known, which holds for 2,926 of them, and these form the test set on which accuracy is measured.
+
+Within this test set, the months around a policy-rate change matter most, because lending rates adjust gradually after the ECB moves rather than all at once. Each change therefore defines an action window of four months: the change month and the three that follow, so a change in April produces a window running from April to July. Of the 2,926 scored observations, 986 fall inside such a window and the other 1,940 in the quieter months outside. Accuracy is reported separately for the two groups, with the action-window result taken as the primary measure. Figure~\ref{fig:action_windows} marks every policy change across the sample and shades the window that follows each one.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/data_chapter/policy_rate_action_windows.pdf}
+\caption{The ECB policy rate over the sample, with policy-change months marked and the four-month action windows shaded.}
+\label{fig:action_windows}
+\end{figure}
+
+Importantly, this window is only a device for organising the evaluation, separating the active months from the quiet ones; it is never given to the models as a predictor. With the dataset now assembled, aligned, and its limitations documented, Chapter~\ref{chap:mod} turns to the models and the way they are trained and evaluated.

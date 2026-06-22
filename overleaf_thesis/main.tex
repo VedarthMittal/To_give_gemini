@@ -1,0 +1,115 @@
+\documentclass[11pt,oneside,a4paper]{book}
+\usepackage{amsthm,amsmath,amssymb,amsfonts,exscale,latexsym,graphicx,float,a4,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[american]{babel}
+\usepackage{hyperref}
+\usepackage{csquotes}
+\usepackage[backend=biber,style=apa,natbib=true]{biblatex}
+\DeclareLanguageMapping{american}{american-apa}
+\addbibresource{BibTeXTemplate.bib}
+
+\renewcommand{\baselinestretch}{1.5}
+\newfloat{listing}{!h}{lol}[chapter]
+\floatname{listing}{Program Listing}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+%\input{tcilatex} % Commented out as it is specific to Scientific WorkPlace
+
+\begin{document}
+\frontmatter
+
+% ---------------------------------------------------------
+% FRONT PAGE (Matches official UvA ThesisTemplate.tex)
+% ---------------------------------------------------------
+\begin{titlepage}
+\vspace*{1.5cm}
+
+\begin{center}
+\textbf{\Large Master's Thesis} \\[2cm]
+\textbf{\huge Forecasting Bank Lending-Rate Adjustments in the Euro Area: \\[0.5cm] Machine Learning versus Econometric Benchmarks} \\[1cm]
+%\textbf{\Large Subtitle, if applicable} \\[2cm]
+\vspace*{2cm}
+{\Large Vedarth Mittal}
+\vspace*{2.5cm}
+
+{\large
+\begin{tabular}{rl}
+Student number: & 14167336 \\
+Date of final version: & \today \\
+Master's programme: & Data Science and Business Analytics \\
+Specialization: & Business Analytics \\
+Supervisor: & Prof.~dr.~S.I.~(Ilker)~Birbil \\
+Second reader: & Rob Goedhart \\
+\end{tabular}
+}
+\vspace*{1.5cm}
+
+{\large \textsc{Faculty of Economics and Business}}
+
+\vspace*{1.5cm}
+
+% Ensure UvA.jpg is copied to the overleaf_thesis directory
+\includegraphics[width=2cm]{UvA.jpg}
+\end{center}
+\end{titlepage}
+
+% ---------------------------------------------------------
+% STATEMENT OF ORIGINALITY
+% ---------------------------------------------------------
+% TODO before submission: replace the provisional declaration below with the
+% exact 2025-2026 wording provided on Canvas or by the programme.
+\newpage
+\thispagestyle{empty}
+\vspace*{5cm}
+\begin{center}
+    \Large \textbf{Statement of Originality}
+\end{center}
+\vspace{1cm}
+This document is written by student Vedarth Mittal who declares to take full responsibility for the contents of this document. I declare that the text and the work presented in this document is original and that no sources other than those mentioned in the text and its references have been used in creating it. I have not used generative AI (such as ChatGPT) to perform substantive analytical or drafting work that circumvents my own learning. The Faculty of Economics and Business is responsible solely for the supervision of completion of the work, not for the contents.
+
+\clearpage
+
+\tableofcontents
+
+\mainmatter
+
+% ---------------------------------------------------------
+% CHAPTERS
+% ---------------------------------------------------------
+\input{01_introduction.tex}
+\input{02_literature_review.tex}
+
+\chapter{Data and Preprocessing}
+\label{chap:data}
+\input{03_data_and_preprocessing.tex}
+
+\chapter{Methodology and Model Design}
+\label{chap:mod}
+\input{04_methodology_and_model_design.tex}
+
+\chapter{Empirical Results}
+\label{chap:res}
+% Scalar, tuning, neural, joint-output, and interpretation results
+
+\chapter{Discussion, Limitations and Future Research}
+\label{chap:discussion}
+% Answers to the research questions, relation to prior literature, limitations,
+% and future research
+
+\chapter{Conclusion}
+\label{chap:conc}
+% Concise synthesis of the thesis contribution and findings
+
+% ---------------------------------------------------------
+% APPENDICES
+% ---------------------------------------------------------
+\appendix
+\chapter{Supplementary Methodological Details and Diagnostics}
+\label{app:supplementary}
+
+\backmatter
+\renewcommand{\baselinestretch}{1}
+\printbibliography[heading=bibintoc,title={Bibliography}]
+
+\end{document}

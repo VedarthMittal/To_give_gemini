@@ -1,0 +1,30 @@
+\chapter{Introduction}
+\label{chap:introduction}
+
+The European Central Bank (ECB) sets one policy rate for the entire euro area. Yet how much of a change in that rate reaches the interest rates banks charge on loans differs widely from one country to another. Firms and households borrow from banks rather than from the central bank, so their cost of credit is set by the bank lending rate, not by the policy rate. The process through which a change in the policy rate feeds into bank lending rates is called interest-rate pass-through \citep{ecb_transmission,ecb_mir_methodology}. This pass-through is typically incomplete and slow \citep{deBondt2002}. Its size and speed also vary across countries and loan types \citep{kok2006}.
+
+These differences are not random. They are linked to observable features of a country's banking system. Banks with weaker balance sheets, marked by a high share of non-performing loans, thin capital, or large holdings of risky sovereign debt, tend to have more incomplete pass-through \citep{altavilla2020,holton2018}. A bank's lending rate also depends on the cost of obtaining its own funds, not the policy rate alone \citep{illes2019}. In more competitive banking markets, where banks have less room to maintain wide margins, pass-through tends to be faster and more complete \citep{vanleuvensteijn2013}.
+
+The standard way to study pass-through is with linear econometric models, most often error-correction models \citep{deBondt2002,kok2006}. These impose a single straight-line relationship between the policy rate and bank lending rates and assume it does not change over time. Both assumptions are restrictive. The response can be uneven, with banks reacting more strongly to rate rises than to cuts \citep{belke2013}. It can also vary across monetary regimes, from the zero lower bound to the rapid tightening that followed \citep{heider2019}. Such models are also designed to measure and explain the relationship rather than to predict future changes.
+
+For prediction, machine learning offers a more flexible alternative. Rather than imposing a fixed linear form, these models learn relationships directly from data, including nonlinear effects and interactions, without requiring them to be specified in advance. They produce predictions that are evaluated on data not used in training \citep{mullainathan2017}. Machine learning is increasingly used in macroeconomic and financial forecasting, where predictors are numerous and relationships are often nonlinear \citep{medeiros2021}.
+
+Whether this flexibility improves prediction for euro-area lending rates is the central question of the thesis:
+
+\begin{quote}
+To what extent do nonlinear machine learning models improve out-of-sample predictive accuracy for monthly euro-area bank lending-rate changes, relative to linear and econometric benchmarks, and which observable features are most important for their predictions?
+\end{quote}
+
+This question is examined through three subquestions:
+
+\begin{enumerate}
+\item Do the nonlinear machine learning models achieve lower out-of-sample prediction error than the benchmarks, particularly in the months surrounding ECB policy-rate changes?
+\item Which policy-rate, macroeconomic, banking-sector, and regime variables are most important for the trained models' predictions?
+\item Does jointly modelling the corporate and household lending-rate changes improve predictive accuracy relative to separate, single-target models?
+\end{enumerate}
+
+To answer these questions, the thesis predicts the monthly change in bank lending rates across 19 euro-area countries, from January 2003 to December 2025. The primary target is lending to non-financial corporations, the rates that firms pay, while lending to households for house purchase serves as a secondary comparison. Each observation also records the policy rate alongside macroeconomic and banking-sector variables. The period covers the low and negative-rate era as well as the steep tightening from 2022, so that a model must predict across changing conditions rather than within a single regime.
+
+On this dataset, models ranging from simple benchmarks to nonlinear methods are evaluated in the same way. Each model is trained only on earlier years and tested on later ones, so that no future information leaks into a prediction. Performance is weighted most heavily around policy-rate changes, since that is when lending rates adjust to policy. The trained models are then examined to identify which variables are most important to their predictions, and a further test asks whether modelling the two borrower groups together improves on modelling each alone. These interpretations describe how the models behave, not what causes lending rates to move.
+
+The remainder of the thesis is organised as follows. Chapter~\ref{chap:LR} reviews the literature on euro-area pass-through, the conditions behind its heterogeneity, the recent monetary regimes, and machine learning for economic prediction. Chapter~\ref{chap:data} describes the data sources and preprocessing. Chapter~\ref{chap:mod} sets out the models, the chronological evaluation, and the interpretation methods. Chapter~\ref{chap:res} reports the results. Chapter~\ref{chap:discussion} discusses them alongside the study's limitations and directions for further research. Chapter~\ref{chap:conc} concludes, drawing together the study's findings.

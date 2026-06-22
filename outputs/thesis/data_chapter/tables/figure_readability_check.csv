@@ -1,0 +1,11 @@
+figure,source_width_in,source_height_in,png_dpi,png_width_px,png_height_px,png_bytes,pdf_bytes,readability_status,notes
+policy_rate_action_windows,7.2,3.8,300,2135,1116,127234,17121,pass,300 dpi PNG plus PDF generated.
+target_distributions,7.2,2.9,300,2216,917,110528,17857,pass,300 dpi PNG plus PDF generated.
+lending_rate_dispersion_over_time,7.2,5.2,300,2135,1595,399950,30558,pass,300 dpi PNG plus PDF generated.
+selected_country_lending_rates_vs_policy,7.4,5.3,300,2194,1737,393771,42025,pass,300 dpi PNG plus PDF generated.
+country_coverage_heatmap,7.2,3.7,300,2134,1076,99292,18545,pass,300 dpi PNG plus PDF generated.
+missingness_bar_chart,7.0,4.2,300,2072,1237,133724,19368,pass,300 dpi PNG plus PDF generated.
+annual_stale_flags_heatmap,7.4,4.8,300,2149,1488,105563,22069,pass,300 dpi PNG plus PDF generated.
+sovereign_spread_over_time,7.2,3.9,300,2135,1146,183773,23151,pass,300 dpi PNG plus PDF generated.
+feature_correlation_heatmap,8.0,7.0,300,2390,2070,281107,23068,pass,300 dpi PNG plus PDF generated.
+loan_to_gdp_distribution,7.4,2.9,300,2196,926,99266,20032,pass,300 dpi PNG plus PDF generated.

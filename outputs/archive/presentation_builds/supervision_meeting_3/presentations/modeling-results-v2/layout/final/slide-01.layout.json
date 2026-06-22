@@ -1,0 +1,483 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/hpp0tp",
+    "id": "hpp0tp",
+    "slide": 1,
+    "layoutId": "9e89caa9-2d70-478e-8e2e-4f33cc794309",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "e9edf94f-e475-452a-82b3-f0aff33ba4b7",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "Aptos",
+      "Aptos Display"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "9e89caa9-2d70-478e-8e2e-4f33cc794309",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "e9edf94f-e475-452a-82b3-f0aff33ba4b7",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "e9edf94f-e475-452a-82b3-f0aff33ba4b7",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/uxc3ylc7",
+      "id": "1",
+      "bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "#F8FAFC",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1kre1w7m",
+      "id": "2",
+      "bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "#172033",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/c3ylc7u5",
+      "id": "3",
+      "bbox": [
+        64,
+        72,
+        5,
+        94
+      ],
+      "geometry": "rect",
+      "fillColor": "#2563EB",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/j6tovaho",
+      "id": "4",
+      "bbox": [
+        88,
+        78,
+        740,
+        22
+      ],
+      "geometry": "rect",
+      "text": "MSc Thesis | Supervision Meeting 3 | 21 May 2026",
+      "textPreview": "MSc Thesis | Supervision Meeting 3 | 21 May 2026",
+      "resolvedFontSize": 13,
+      "resolvedTextStyle": {
+        "fontSize": 13,
+        "typeface": "Aptos",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "MSc Thesis | Supervision Meeting 3 | 21 May 2026"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "MSc Thesis | Supervision Meeting 3 | 21 May 2026",
+          "runs": [
+            {
+              "index": 1,
+              "text": "MSc Thesis | Supervision Meeting 3 | 21 May 2026",
+              "fontSize": 13,
+              "typeface": "Aptos",
+              "color": "#C8D4E3",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ulwval87",
+      "id": "5",
+      "bbox": [
+        64,
+        186,
+        760,
+        132
+      ],
+      "geometry": "rect",
+      "text": "Predictive Pass-Through\nModeling",
+      "textPreview": "Predictive Pass-Through | Modeling",
+      "resolvedFontSize": 50,
+      "resolvedTextStyle": {
+        "fontSize": 50,
+        "typeface": "Aptos Display",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Predictive Pass-Through"
+          },
+          {
+            "index": 2,
+            "text": "Modeling"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Predictive Pass-Through",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Predictive Pass-Through",
+              "fontSize": 50,
+              "typeface": "Aptos Display",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "Modeling",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Modeling",
+              "fontSize": 50,
+              "typeface": "Aptos Display",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1cfa9w3m",
+      "id": "6",
+      "bbox": [
+        68,
+        342,
+        720,
+        30
+      ],
+      "geometry": "rect",
+      "text": "Pipeline, evaluation design, and first results",
+      "textPreview": "Pipeline, evaluation design, and first results",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "fontSize": 22,
+        "typeface": "Aptos",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Pipeline, evaluation design, and first results"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Pipeline, evaluation design, and first results",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Pipeline, evaluation design, and first results",
+              "fontSize": 22,
+              "typeface": "Aptos",
+              "color": "#DDE6F2"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/crmhk3q5",
+      "id": "7",
+      "bbox": [
+        70,
+        440,
+        300,
+        2
+      ],
+      "geometry": "rect",
+      "fillColor": "#526176",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/j2t83itg",
+      "id": "8",
+      "bbox": [
+        68,
+        468,
+        790,
+        44
+      ],
+      "geometry": "rect",
+      "text": "Nonlinear Interest Rate Pass-Through in the Euro Area: A Machine Learning Approach",
+      "textPreview": "Nonlinear Interest Rate Pass-Through in the Euro Area: A Machine Learning Approach",
+      "resolvedFontSize": 17,
+      "resolvedTextStyle": {
+        "fontSize": 17,
+        "typeface": "Aptos",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Nonlinear Interest Rate Pass-Through in the Euro Area: A Machine Learning Approach"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Nonlinear Interest Rate Pass-Through in the Euro Area: A Machine Learning Approach",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Nonlinear Interest Rate Pass-Through in the Euro Area: A Machine Learning Approach",
+              "fontSize": 17,
+              "typeface": "Aptos",
+              "color": "#DDE6F2"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qh0fepkz",
+      "id": "9",
+      "bbox": [
+        64,
+        606,
+        560,
+        44
+      ],
+      "geometry": "rect",
+      "text": "Vedarth Mittal | 14167339\nSupervisor: Prof. Dr. S.I. Birbil",
+      "textPreview": "Vedarth Mittal | 14167339 | Supervisor: Prof. Dr. S.I. Birbil",
+      "resolvedFontSize": 13,
+      "resolvedTextStyle": {
+        "fontSize": 13,
+        "typeface": "Aptos",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Vedarth Mittal | 14167339"
+          },
+          {
+            "index": 2,
+            "text": "Supervisor: Prof. Dr. S.I. Birbil"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Vedarth Mittal | 14167339",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Vedarth Mittal | 14167339",
+              "fontSize": 13,
+              "typeface": "Aptos",
+              "color": "#C8D4E3"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "Supervisor: Prof. Dr. S.I. Birbil",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Supervisor: Prof. Dr. S.I. Birbil",
+              "fontSize": 13,
+              "typeface": "Aptos",
+              "color": "#C8D4E3"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/s36hcrmh",
+      "id": "10",
+      "bbox": [
+        800,
+        606,
+        360,
+        44
+      ],
+      "geometry": "rect",
+      "text": "University of Amsterdam\nMSc Data Science and Business Analytics",
+      "textPreview": "University of Amsterdam | MSc Data Science and Business Analytics",
+      "resolvedFontSize": 13,
+      "resolvedTextStyle": {
+        "fontSize": 13,
+        "typeface": "Aptos",
+        "alignment": "right"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "University of Amsterdam"
+          },
+          {
+            "index": 2,
+            "text": "MSc Data Science and Business Analytics"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "University of Amsterdam",
+          "runs": [
+            {
+              "index": 1,
+              "text": "University of Amsterdam",
+              "fontSize": 13,
+              "typeface": "Aptos",
+              "color": "#C8D4E3"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "MSc Data Science and Business Analytics",
+          "runs": [
+            {
+              "index": 1,
+              "text": "MSc Data Science and Business Analytics",
+              "fontSize": 13,
+              "typeface": "Aptos",
+              "color": "#C8D4E3"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}

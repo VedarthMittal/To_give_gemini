@@ -1,0 +1,14 @@
+split,train_rows,evaluation_rows,train_end,evaluation_start,passed
+multioutput_outer_2013,2280,204,2012-12-01,2013-01-01,True
+multioutput_outer_2014,2508,215,2013-12-01,2014-01-01,True
+multioutput_outer_2015,2736,227,2014-12-01,2015-01-01,True
+multioutput_outer_2016,2964,228,2015-12-01,2016-01-01,True
+multioutput_outer_2017,3192,228,2016-12-01,2017-01-01,True
+multioutput_outer_2018,3420,228,2017-12-01,2018-01-01,True
+multioutput_outer_2019,3648,228,2018-12-01,2019-01-01,True
+multioutput_outer_2020,3876,228,2019-12-01,2020-01-01,True
+multioutput_outer_2021,4104,228,2020-12-01,2021-01-01,True
+multioutput_outer_2022,4332,228,2021-12-01,2022-01-01,True
+multioutput_outer_2023,4560,228,2022-12-01,2023-01-01,True
+multioutput_outer_2024,4788,228,2023-12-01,2024-01-01,True
+multioutput_outer_2025,5016,228,2024-12-01,2025-01-01,True
